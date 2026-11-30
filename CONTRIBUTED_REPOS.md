@@ -83,6 +83,8 @@
 
 ## External
 
+- [petercinibulk/envied](https://github.com/petercinibulk/envied)
+- [dsc-uob/subtitle](https://github.com/dsc-uob/subtitle)
 - [foam-foundation/foam3](https://github.com/foam-foundation/foam3)
 - [serverpod/relic](https://github.com/serverpod/relic)
 - [pytorch/executorch](https://github.com/pytorch/executorch)
@@ -97,7 +99,6 @@
 - [flutter/flutter](https://github.com/flutter/flutter)
 - [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
 - [agentcathq/webmcp-react](https://github.com/agentcathq/webmcp-react)
-- [dsc-uob/subtitle](https://github.com/dsc-uob/subtitle)
 - [Sakkary/Auto-Angles-finder](https://github.com/Sakkary/Auto-Angles-finder)
 - [Sakkary/Movie-Picker](https://github.com/Sakkary/Movie-Picker)
 - [media-kit/media-kit](https://github.com/media-kit/media-kit)
@@ -111,7 +112,6 @@
 - [aakashkondhalkar/external_path](https://github.com/aakashkondhalkar/external_path)
 - [rainyl/opencv.full](https://github.com/rainyl/opencv.full)
 - [prabhuc94/desktop_screenshot](https://github.com/prabhuc94/desktop_screenshot)
-- [kodjodevf/mangayomi-extensions](https://github.com/kodjodevf/mangayomi-extensions)
 - [fastforgedev/fastforge](https://github.com/fastforgedev/fastforge)
 - [justfoolingaround/animdl](https://github.com/justfoolingaround/animdl)
 - [marchdev-tk/mdcharts](https://github.com/marchdev-tk/mdcharts)

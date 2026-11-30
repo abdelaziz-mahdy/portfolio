@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-29T11:21:13+00:00",
+    "generated_at": "2026-11-30T12:47:58+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1181,8 +1181,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1859,
-            "forks": 538,
+            "stars": 1860,
+            "forks": 537,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-11-29T09:44:46Z",
+            "updated_at": "2026-11-29T11:55:03Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1243,6 +1243,55 @@
         }
     ],
     "pull_requests": {
+        "petercinibulk/envied": {
+            "repo_stars": 231,
+            "repo_link": "https://github.com/petercinibulk/envied",
+            "repo_description": "Handles environment variables in dart from a .env file.",
+            "prs": [
+                {
+                    "title": "chore(deps): allow build 5 in envied_generator",
+                    "link": "https://github.com/petercinibulk/envied/pull/213",
+                    "state": "open",
+                    "created_at": "2026-11-29T15:43:44Z",
+                    "merged_at": null
+                }
+            ]
+        },
+        "dsc-uob/subtitle": {
+            "repo_stars": 13,
+            "repo_link": "https://github.com/dsc-uob/subtitle",
+            "repo_description": "Subtitle decoder package, enables you to handle translation data smoothly.",
+            "prs": [
+                {
+                    "title": "chore(deps): allow universal_io 2.3",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/25",
+                    "state": "open",
+                    "created_at": "2026-11-29T15:38:20Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Fix/parser and search perf",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/23",
+                    "state": "closed",
+                    "created_at": "2026-05-05T00:05:44Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "fix(subtitle): handle VTT positioning directives in subtitle parsing",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/19",
+                    "state": "closed",
+                    "created_at": "2025-08-31T16:27:58Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "General fixes related to new line handling, and adding tests for all formats",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/18",
+                    "state": "merged",
+                    "created_at": "2024-12-23T02:06:44Z",
+                    "merged_at": "2025-01-31T13:15:57Z"
+                }
+            ]
+        },
         "foam-foundation/foam3": {
             "repo_stars": 50,
             "repo_link": "https://github.com/foam-foundation/foam3",
@@ -6466,7 +6515,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5200,
+            "repo_stars": 5202,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6977,7 +7026,7 @@
             ]
         },
         "rainyl/opencv_dart": {
-            "repo_stars": 254,
+            "repo_stars": 253,
             "repo_link": "https://github.com/rainyl/opencv_dart",
             "repo_description": "OpenCV bindings for Dart language and Flutter. Support Asynchronous Now!",
             "prs": [
@@ -7159,7 +7208,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181453,
+            "repo_stars": 181484,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7284,34 +7333,6 @@
                 }
             ]
         },
-        "dsc-uob/subtitle": {
-            "repo_stars": 13,
-            "repo_link": "https://github.com/dsc-uob/subtitle",
-            "repo_description": "Subtitle decoder package, enables you to handle translation data smoothly.",
-            "prs": [
-                {
-                    "title": "Fix/parser and search perf",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/23",
-                    "state": "closed",
-                    "created_at": "2026-05-05T00:05:44Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "fix(subtitle): handle VTT positioning directives in subtitle parsing",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/19",
-                    "state": "closed",
-                    "created_at": "2025-08-31T16:27:58Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "General fixes related to new line handling, and adding tests for all formats",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/18",
-                    "state": "merged",
-                    "created_at": "2024-12-23T02:06:44Z",
-                    "merged_at": "2025-01-31T13:15:57Z"
-                }
-            ]
-        },
         "Sakkary/Auto-Angles-finder": {
             "repo_stars": 0,
             "repo_link": "https://github.com/Sakkary/Auto-Angles-finder",
@@ -7341,7 +7362,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1859,
+            "repo_stars": 1860,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -7789,7 +7810,7 @@
             ]
         },
         "vicajilau/flutter_file_picker": {
-            "repo_stars": 1572,
+            "repo_stars": 1574,
             "repo_link": "https://github.com/vicajilau/flutter_file_picker",
             "repo_description": "File picker plugin for Flutter, compatible with mobile (iOS & Android), Web, Desktop (Mac, Linux, Windows) platforms with Flutter Go support.",
             "prs": [
@@ -7921,20 +7942,6 @@
                 }
             ]
         },
-        "kodjodevf/mangayomi-extensions": {
-            "repo_stars": 364,
-            "repo_link": "https://github.com/kodjodevf/mangayomi-extensions",
-            "repo_description": "Public source extensions (Manga & novels only) for the Mangayomi app.",
-            "prs": [
-                {
-                    "title": "Update gogoanime.dart",
-                    "link": "https://github.com/kodjodevf/mangayomi-extensions/pull/47",
-                    "state": "merged",
-                    "created_at": "2024-04-22T16:07:36Z",
-                    "merged_at": "2024-04-22T18:12:33Z"
-                }
-            ]
-        },
         "fastforgedev/fastforge": {
             "repo_stars": 1151,
             "repo_link": "https://github.com/fastforgedev/fastforge",
@@ -8055,7 +8062,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12844,
+            "repo_stars": 12845,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8181,7 +8188,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17698,
+            "repo_stars": 17697,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [

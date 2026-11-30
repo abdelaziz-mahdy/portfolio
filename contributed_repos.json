@@ -315,6 +315,14 @@
     ],
     "external": [
         {
+            "name": "petercinibulk/envied",
+            "link": "https://github.com/petercinibulk/envied"
+        },
+        {
+            "name": "dsc-uob/subtitle",
+            "link": "https://github.com/dsc-uob/subtitle"
+        },
+        {
             "name": "foam-foundation/foam3",
             "link": "https://github.com/foam-foundation/foam3"
         },
@@ -371,10 +379,6 @@
             "link": "https://github.com/agentcathq/webmcp-react"
         },
         {
-            "name": "dsc-uob/subtitle",
-            "link": "https://github.com/dsc-uob/subtitle"
-        },
-        {
             "name": "Sakkary/Auto-Angles-finder",
             "link": "https://github.com/Sakkary/Auto-Angles-finder"
         },
@@ -425,10 +429,6 @@
         {
             "name": "prabhuc94/desktop_screenshot",
             "link": "https://github.com/prabhuc94/desktop_screenshot"
-        },
-        {
-            "name": "kodjodevf/mangayomi-extensions",
-            "link": "https://github.com/kodjodevf/mangayomi-extensions"
         },
         {
             "name": "fastforgedev/fastforge",
