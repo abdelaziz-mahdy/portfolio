@@ -83,9 +83,10 @@
 
 ## External
 
+- [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
+- [foam-foundation/foam3](https://github.com/foam-foundation/foam3)
 - [petercinibulk/envied](https://github.com/petercinibulk/envied)
 - [dsc-uob/subtitle](https://github.com/dsc-uob/subtitle)
-- [foam-foundation/foam3](https://github.com/foam-foundation/foam3)
 - [serverpod/relic](https://github.com/serverpod/relic)
 - [pytorch/executorch](https://github.com/pytorch/executorch)
 - [wang-bin/fvp](https://github.com/wang-bin/fvp)
@@ -97,7 +98,6 @@
 - [foam-foundation/FOAM-LSP](https://github.com/foam-foundation/FOAM-LSP)
 - [rainyl/opencv_dart](https://github.com/rainyl/opencv_dart)
 - [flutter/flutter](https://github.com/flutter/flutter)
-- [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
 - [agentcathq/webmcp-react](https://github.com/agentcathq/webmcp-react)
 - [Sakkary/Auto-Angles-finder](https://github.com/Sakkary/Auto-Angles-finder)
 - [Sakkary/Movie-Picker](https://github.com/Sakkary/Movie-Picker)

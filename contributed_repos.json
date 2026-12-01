@@ -315,16 +315,20 @@
     ],
     "external": [
         {
+            "name": "wyrindev/flutter-media-session",
+            "link": "https://github.com/wyrindev/flutter-media-session"
+        },
+        {
+            "name": "foam-foundation/foam3",
+            "link": "https://github.com/foam-foundation/foam3"
+        },
+        {
             "name": "petercinibulk/envied",
             "link": "https://github.com/petercinibulk/envied"
         },
         {
             "name": "dsc-uob/subtitle",
             "link": "https://github.com/dsc-uob/subtitle"
-        },
-        {
-            "name": "foam-foundation/foam3",
-            "link": "https://github.com/foam-foundation/foam3"
         },
         {
             "name": "serverpod/relic",
@@ -369,10 +373,6 @@
         {
             "name": "flutter/flutter",
             "link": "https://github.com/flutter/flutter"
-        },
-        {
-            "name": "wyrindev/flutter-media-session",
-            "link": "https://github.com/wyrindev/flutter-media-session"
         },
         {
             "name": "agentcathq/webmcp-react",

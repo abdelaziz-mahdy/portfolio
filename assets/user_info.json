@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-30T12:47:58+00:00",
+    "generated_at": "2026-12-01T20:15:59+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1243,52 +1243,94 @@
         }
     ],
     "pull_requests": {
-        "petercinibulk/envied": {
-            "repo_stars": 231,
-            "repo_link": "https://github.com/petercinibulk/envied",
-            "repo_description": "Handles environment variables in dart from a .env file.",
+        "wyrindev/flutter-media-session": {
+            "repo_stars": 4,
+            "repo_link": "https://github.com/wyrindev/flutter-media-session",
+            "repo_description": "Flutter plugin for native media session & lock screen controls",
             "prs": [
                 {
-                    "title": "chore(deps): allow build 5 in envied_generator",
-                    "link": "https://github.com/petercinibulk/envied/pull/213",
+                    "title": "fix(android): stop leaving a resume card when nothing can be resumed",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/66",
                     "state": "open",
-                    "created_at": "2026-11-29T15:43:44Z",
-                    "merged_at": null
-                }
-            ]
-        },
-        "dsc-uob/subtitle": {
-            "repo_stars": 13,
-            "repo_link": "https://github.com/dsc-uob/subtitle",
-            "repo_description": "Subtitle decoder package, enables you to handle translation data smoothly.",
-            "prs": [
-                {
-                    "title": "chore(deps): allow universal_io 2.3",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/25",
-                    "state": "open",
-                    "created_at": "2026-11-29T15:38:20Z",
+                    "created_at": "2026-12-01T00:13:16Z",
                     "merged_at": null
                 },
                 {
-                    "title": "Fix/parser and search perf",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/23",
+                    "title": "fix(android): tear down the service when the app task is removed",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/41",
                     "state": "closed",
-                    "created_at": "2026-05-05T00:05:44Z",
+                    "created_at": "2026-09-07T14:52:36Z",
                     "merged_at": null
                 },
                 {
-                    "title": "fix(subtitle): handle VTT positioning directives in subtitle parsing",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/19",
-                    "state": "closed",
-                    "created_at": "2025-08-31T16:27:58Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "General fixes related to new line handling, and adding tests for all formats",
-                    "link": "https://github.com/dsc-uob/subtitle/pull/18",
+                    "title": "fix(android): [v3] hold the foreground service while background keep-alive is enabled",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/36",
                     "state": "merged",
-                    "created_at": "2024-12-23T02:06:44Z",
-                    "merged_at": "2025-01-31T13:15:57Z"
+                    "created_at": "2026-08-30T15:43:25Z",
+                    "merged_at": "2026-08-31T00:51:12Z"
+                },
+                {
+                    "title": "fix(android): [v2] hold the foreground service while background keep-alive is enabled",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/35",
+                    "state": "closed",
+                    "created_at": "2026-08-30T15:43:17Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "feat: [v3 / main] opt-in cross-platform background keep-alive (setBackgroundKeepAlive)",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/28",
+                    "state": "merged",
+                    "created_at": "2026-06-07T18:09:34Z",
+                    "merged_at": "2026-06-29T12:05:20Z"
+                },
+                {
+                    "title": "feat: [v2 / release-2.3.0] opt-in cross-platform background keep-alive (setBackgroundKeepAlive)",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/27",
+                    "state": "merged",
+                    "created_at": "2026-06-07T18:09:16Z",
+                    "merged_at": "2026-06-29T12:05:54Z"
+                },
+                {
+                    "title": "fix(android): expose playback state via accessor for outer service",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/16",
+                    "state": "merged",
+                    "created_at": "2026-04-19T22:59:15Z",
+                    "merged_at": "2026-04-20T00:07:38Z"
+                },
+                {
+                    "title": "Suggestion: opt-in audio focus / interruption handling on Android (#12)",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/14",
+                    "state": "merged",
+                    "created_at": "2026-04-19T13:34:47Z",
+                    "merged_at": "2026-04-19T15:32:09Z"
+                },
+                {
+                    "title": "feat: add macOS and iOS platform support",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/13",
+                    "state": "merged",
+                    "created_at": "2026-04-12T15:12:20Z",
+                    "merged_at": "2026-04-19T14:46:08Z"
+                },
+                {
+                    "title": "fix: notification not appearing \u2014 addSession + startForegroundService",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/3",
+                    "state": "closed",
+                    "created_at": "2026-04-06T00:49:26Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "feat: add updateAvailableActions to enable/disable media controls",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/2",
+                    "state": "closed",
+                    "created_at": "2026-04-05T21:26:13Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "feat: pass seekTo position from native to Dart",
+                    "link": "https://github.com/wyrindev/flutter-media-session/pull/1",
+                    "state": "merged",
+                    "created_at": "2026-04-05T21:08:58Z",
+                    "merged_at": "2026-04-06T05:40:44Z"
                 }
             ]
         },
@@ -1298,11 +1340,39 @@
             "repo_description": "FOAM: Feature-Oriented Active Modeller, Version 3",
             "prs": [
                 {
-                    "title": "PT-FIXES:DOS-5957 Keep a finished job finished when a resend races its end",
-                    "link": "https://github.com/foam-foundation/foam3/pull/5985",
+                    "title": "Skills and guide: client tests, context-only classes, javaFactory on put",
+                    "link": "https://github.com/foam-foundation/foam3/pull/5999",
                     "state": "open",
-                    "created_at": "2026-11-27T21:25:50Z",
+                    "created_at": "2026-11-30T22:32:10Z",
                     "merged_at": null
+                },
+                {
+                    "title": "PT-FIXES:DOS-6049 Decode an upload batch when its Job runs, in the submitter's context",
+                    "link": "https://github.com/foam-foundation/foam3/pull/5998",
+                    "state": "merged",
+                    "created_at": "2026-11-30T21:59:26Z",
+                    "merged_at": "2026-11-30T23:40:16Z"
+                },
+                {
+                    "title": "PT-FIXES:DOS-5957 Stop a Job running twice or getting stuck, job package only",
+                    "link": "https://github.com/foam-foundation/foam3/pull/5996",
+                    "state": "merged",
+                    "created_at": "2026-11-30T15:57:35Z",
+                    "merged_at": "2026-11-30T17:23:03Z"
+                },
+                {
+                    "title": "PT-FIXES:DOS-6021 Chart palettes and styles, picked separately",
+                    "link": "https://github.com/foam-foundation/foam3/pull/5995",
+                    "state": "open",
+                    "created_at": "2026-11-30T14:08:19Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "PT-FIXES:DOS-5957 A requiresLock rule decides on the object as stored at the write",
+                    "link": "https://github.com/foam-foundation/foam3/pull/5985",
+                    "state": "merged",
+                    "created_at": "2026-11-27T21:25:50Z",
+                    "merged_at": "2026-11-30T17:26:06Z"
                 },
                 {
                     "title": "Skills: an unset Enum reads its first declared value, not ordinal 0",
@@ -6493,8 +6563,57 @@
                 }
             ]
         },
+        "petercinibulk/envied": {
+            "repo_stars": 231,
+            "repo_link": "https://github.com/petercinibulk/envied",
+            "repo_description": "Handles environment variables in dart from a .env file.",
+            "prs": [
+                {
+                    "title": "chore(deps): allow build 5 in envied_generator",
+                    "link": "https://github.com/petercinibulk/envied/pull/213",
+                    "state": "open",
+                    "created_at": "2026-11-29T15:43:44Z",
+                    "merged_at": null
+                }
+            ]
+        },
+        "dsc-uob/subtitle": {
+            "repo_stars": 13,
+            "repo_link": "https://github.com/dsc-uob/subtitle",
+            "repo_description": "Subtitle decoder package, enables you to handle translation data smoothly.",
+            "prs": [
+                {
+                    "title": "chore(deps): allow universal_io 2.3",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/25",
+                    "state": "open",
+                    "created_at": "2026-11-29T15:38:20Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Fix/parser and search perf",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/23",
+                    "state": "closed",
+                    "created_at": "2026-05-05T00:05:44Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "fix(subtitle): handle VTT positioning directives in subtitle parsing",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/19",
+                    "state": "closed",
+                    "created_at": "2025-08-31T16:27:58Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "General fixes related to new line handling, and adding tests for all formats",
+                    "link": "https://github.com/dsc-uob/subtitle/pull/18",
+                    "state": "merged",
+                    "created_at": "2024-12-23T02:06:44Z",
+                    "merged_at": "2025-01-31T13:15:57Z"
+                }
+            ]
+        },
         "serverpod/relic": {
-            "repo_stars": 146,
+            "repo_stars": 149,
             "repo_link": "https://github.com/serverpod/relic",
             "repo_description": "A high-performance web server framework inspired by Shelf. Relic provides a robust, type-safe, and efficient foundation for building scalable web services.",
             "prs": [
@@ -6515,7 +6634,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5202,
+            "repo_stars": 5204,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6746,7 +6865,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2511,
+            "repo_stars": 2512,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7208,7 +7327,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181484,
+            "repo_stars": 181521,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7232,90 +7351,6 @@
                     "state": "closed",
                     "created_at": "2025-10-06T23:42:52Z",
                     "merged_at": null
-                }
-            ]
-        },
-        "wyrindev/flutter-media-session": {
-            "repo_stars": 4,
-            "repo_link": "https://github.com/wyrindev/flutter-media-session",
-            "repo_description": "Flutter plugin for native media session & lock screen controls",
-            "prs": [
-                {
-                    "title": "fix(android): tear down the service when the app task is removed",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/41",
-                    "state": "closed",
-                    "created_at": "2026-09-07T14:52:36Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "fix(android): [v3] hold the foreground service while background keep-alive is enabled",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/36",
-                    "state": "merged",
-                    "created_at": "2026-08-30T15:43:25Z",
-                    "merged_at": "2026-08-31T00:51:12Z"
-                },
-                {
-                    "title": "fix(android): [v2] hold the foreground service while background keep-alive is enabled",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/35",
-                    "state": "closed",
-                    "created_at": "2026-08-30T15:43:17Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "feat: [v3 / main] opt-in cross-platform background keep-alive (setBackgroundKeepAlive)",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/28",
-                    "state": "merged",
-                    "created_at": "2026-06-07T18:09:34Z",
-                    "merged_at": "2026-06-29T12:05:20Z"
-                },
-                {
-                    "title": "feat: [v2 / release-2.3.0] opt-in cross-platform background keep-alive (setBackgroundKeepAlive)",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/27",
-                    "state": "merged",
-                    "created_at": "2026-06-07T18:09:16Z",
-                    "merged_at": "2026-06-29T12:05:54Z"
-                },
-                {
-                    "title": "fix(android): expose playback state via accessor for outer service",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/16",
-                    "state": "merged",
-                    "created_at": "2026-04-19T22:59:15Z",
-                    "merged_at": "2026-04-20T00:07:38Z"
-                },
-                {
-                    "title": "Suggestion: opt-in audio focus / interruption handling on Android (#12)",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/14",
-                    "state": "merged",
-                    "created_at": "2026-04-19T13:34:47Z",
-                    "merged_at": "2026-04-19T15:32:09Z"
-                },
-                {
-                    "title": "feat: add macOS and iOS platform support",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/13",
-                    "state": "merged",
-                    "created_at": "2026-04-12T15:12:20Z",
-                    "merged_at": "2026-04-19T14:46:08Z"
-                },
-                {
-                    "title": "fix: notification not appearing \u2014 addSession + startForegroundService",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/3",
-                    "state": "closed",
-                    "created_at": "2026-04-06T00:49:26Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "feat: add updateAvailableActions to enable/disable media controls",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/2",
-                    "state": "closed",
-                    "created_at": "2026-04-05T21:26:13Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "feat: pass seekTo position from native to Dart",
-                    "link": "https://github.com/wyrindev/flutter-media-session/pull/1",
-                    "state": "merged",
-                    "created_at": "2026-04-05T21:08:58Z",
-                    "merged_at": "2026-04-06T05:40:44Z"
                 }
             ]
         },
@@ -7726,7 +7761,7 @@
             ]
         },
         "Frezyx/talker": {
-            "repo_stars": 846,
+            "repo_stars": 844,
             "repo_link": "https://github.com/Frezyx/talker",
             "repo_description": "\u260e\ufe0f Advanced error handler and logger for dart and flutter apps",
             "prs": [
@@ -7957,7 +7992,7 @@
             ]
         },
         "justfoolingaround/animdl": {
-            "repo_stars": 1529,
+            "repo_stars": 1528,
             "repo_link": "https://github.com/justfoolingaround/animdl",
             "repo_description": "A highly efficient, fast, powerful and light-weight anime downloader and streamer for your favorite anime.",
             "prs": [
@@ -8188,7 +8223,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17697,
+            "repo_stars": 17699,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
