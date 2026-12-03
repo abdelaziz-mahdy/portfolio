@@ -83,8 +83,8 @@
 
 ## External
 
-- [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
 - [foam-foundation/foam3](https://github.com/foam-foundation/foam3)
+- [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
 - [petercinibulk/envied](https://github.com/petercinibulk/envied)
 - [dsc-uob/subtitle](https://github.com/dsc-uob/subtitle)
 - [serverpod/relic](https://github.com/serverpod/relic)

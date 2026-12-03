@@ -315,12 +315,12 @@
     ],
     "external": [
         {
-            "name": "wyrindev/flutter-media-session",
-            "link": "https://github.com/wyrindev/flutter-media-session"
-        },
-        {
             "name": "foam-foundation/foam3",
             "link": "https://github.com/foam-foundation/foam3"
+        },
+        {
+            "name": "wyrindev/flutter-media-session",
+            "link": "https://github.com/wyrindev/flutter-media-session"
         },
         {
             "name": "petercinibulk/envied",
