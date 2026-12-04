@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-03T01:26:38+00:00",
+    "generated_at": "2026-12-04T03:48:08+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1181,8 +1181,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1860,
-            "forks": 538,
+            "stars": 1861,
+            "forks": 540,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-11-29T11:55:03Z",
+            "updated_at": "2026-12-03T13:58:38Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1249,11 +1249,39 @@
             "repo_description": "FOAM: Feature-Oriented Active Modeller, Version 3",
             "prs": [
                 {
+                    "title": "Show --watch outcomes in the page, with a Restart server button",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6015",
+                    "state": "open",
+                    "created_at": "2026-12-04T02:16:09Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "PT-FIXES:DOS-6045 Let a command pin the prompt line to one toolbar",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6014",
+                    "state": "open",
+                    "created_at": "2026-12-04T02:11:53Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "PT-FIXES:DOS-6045 Let a command fill the Console's right sidebar",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6013",
+                    "state": "open",
+                    "created_at": "2026-12-04T02:11:46Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "PT-FIXES:DOS-6045 Let a FlowMenu open its flow in any mode",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6012",
+                    "state": "open",
+                    "created_at": "2026-12-04T02:11:40Z",
+                    "merged_at": null
+                },
+                {
                     "title": "PT-FIXES:DOS-4076 FObjectArray errors slot built once per object",
                     "link": "https://github.com/foam-foundation/foam3/pull/6002",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-01T21:04:58Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-03T18:40:21Z"
                 },
                 {
                     "title": "Run tests.jrl code tests where test() is defined",
@@ -6886,7 +6914,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2514,
+            "repo_stars": 2515,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7026,9 +7054,9 @@
                 {
                     "title": "Show which permissions a property needs, in hover, inlay hints, tokens and a foam_permissions MCP tool",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/36",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-11-05T23:26:55Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-03T23:58:45Z"
                 },
                 {
                     "title": "Mark u2 builder calls by intent in semantic tokens so start/end read as a pair",
@@ -7348,7 +7376,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181567,
+            "repo_stars": 181588,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7418,7 +7446,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1860,
+            "repo_stars": 1861,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -7824,7 +7852,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5350,
+            "repo_stars": 5351,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -7866,7 +7894,7 @@
             ]
         },
         "vicajilau/flutter_file_picker": {
-            "repo_stars": 1574,
+            "repo_stars": 1575,
             "repo_link": "https://github.com/vicajilau/flutter_file_picker",
             "repo_description": "File picker plugin for Flutter, compatible with mobile (iOS & Android), Web, Desktop (Mac, Linux, Windows) platforms with Flutter Go support.",
             "prs": [
@@ -8244,7 +8272,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17698,
+            "repo_stars": 17700,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
