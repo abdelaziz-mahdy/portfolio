@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-04T03:48:08+00:00",
+    "generated_at": "2026-12-05T11:24:46+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1861,
-            "forks": 540,
+            "forks": 544,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 62,
-            "forks": 104,
+            "forks": 105,
             "language": "Nix",
             "topics": [
                 "build",
@@ -1249,18 +1249,60 @@
             "repo_description": "FOAM: Feature-Oriented Active Modeller, Version 3",
             "prs": [
                 {
+                    "title": "PT-FIXES:DOS-6154 Share a command's parser across clones",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6029",
+                    "state": "merged",
+                    "created_at": "2026-12-04T17:39:49Z",
+                    "merged_at": "2026-12-04T17:55:20Z"
+                },
+                {
+                    "title": "Return the delegate's promise from the caching DAOs' removeAll_",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6024",
+                    "state": "merged",
+                    "created_at": "2026-12-04T15:18:43Z",
+                    "merged_at": "2026-12-04T15:33:12Z"
+                },
+                {
+                    "title": "PT-FIXES:DOS-6092 Compare a dotted path to a value in AScript",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6023",
+                    "state": "open",
+                    "created_at": "2026-12-04T15:06:41Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Make the client tests pass in CI",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6021",
+                    "state": "merged",
+                    "created_at": "2026-12-04T14:58:13Z",
+                    "merged_at": "2026-12-04T15:31:56Z"
+                },
+                {
+                    "title": "Write a client test's failures ahead of its successes",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6020",
+                    "state": "merged",
+                    "created_at": "2026-12-04T14:57:58Z",
+                    "merged_at": "2026-12-04T15:31:41Z"
+                },
+                {
+                    "title": "Run client tests in CI",
+                    "link": "https://github.com/foam-foundation/foam3/pull/6019",
+                    "state": "merged",
+                    "created_at": "2026-12-04T14:42:14Z",
+                    "merged_at": "2026-12-04T15:31:22Z"
+                },
+                {
                     "title": "Show --watch outcomes in the page, with a Restart server button",
                     "link": "https://github.com/foam-foundation/foam3/pull/6015",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-04T02:16:09Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-04T14:05:42Z"
                 },
                 {
                     "title": "PT-FIXES:DOS-6045 Let a command pin the prompt line to one toolbar",
                     "link": "https://github.com/foam-foundation/foam3/pull/6014",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-04T02:11:53Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-04T13:53:26Z"
                 },
                 {
                     "title": "PT-FIXES:DOS-6045 Let a command fill the Console's right sidebar",
@@ -1272,9 +1314,9 @@
                 {
                     "title": "PT-FIXES:DOS-6045 Let a FlowMenu open its flow in any mode",
                     "link": "https://github.com/foam-foundation/foam3/pull/6012",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-04T02:11:40Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-04T13:49:38Z"
                 },
                 {
                     "title": "PT-FIXES:DOS-4076 FObjectArray errors slot built once per object",
@@ -1349,9 +1391,9 @@
                 {
                     "title": "PT-FIXES:DOS-5644 Keep a currency or country set right after clone()",
                     "link": "https://github.com/foam-foundation/foam3/pull/5982",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-11-27T18:13:55Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-04T14:06:55Z"
                 },
                 {
                     "title": "PT-FIXES:DOS-6021 Add a foam-reflow-builder skill",
@@ -1578,14 +1620,14 @@
                     "merged_at": "2026-11-19T19:23:21Z"
                 },
                 {
-                    "title": "PT-FIXES:DOS-5676 Run the browser RAG demo's models on WebGPU in a Web Worker",
+                    "title": "PT-FIXES:DOS-5676 LLM guide: the browser RAG demo keeps the last 3 questions",
                     "link": "https://github.com/foam-foundation/foam3/pull/5899",
                     "state": "open",
                     "created_at": "2026-11-19T19:01:00Z",
                     "merged_at": null
                 },
                 {
-                    "title": "PT-FIXES:DOS-5676 Let a VectorStoreDAO search drop rows below a minimum score before ranking",
+                    "title": "PT-FIXES:DOS-5676 Let a VectorStoreDAO search drop rows below a minimum score before the predicate",
                     "link": "https://github.com/foam-foundation/foam3/pull/5898",
                     "state": "open",
                     "created_at": "2026-11-19T19:00:55Z",
@@ -6529,9 +6571,9 @@
                 {
                     "title": "fix(android): stop leaving a resume card when nothing can be resumed",
                     "link": "https://github.com/wyrindev/flutter-media-session/pull/66",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-01T00:13:16Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-05T08:41:52Z"
                 },
                 {
                     "title": "fix(android): tear down the service when the app task is removed",
@@ -6662,7 +6704,7 @@
             ]
         },
         "serverpod/relic": {
-            "repo_stars": 149,
+            "repo_stars": 150,
             "repo_link": "https://github.com/serverpod/relic",
             "repo_description": "A high-performance web server framework inspired by Shelf. Relic provides a robust, type-safe, and efficient foundation for building scalable web services.",
             "prs": [
@@ -6683,7 +6725,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5209,
+            "repo_stars": 5215,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6914,7 +6956,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2515,
+            "repo_stars": 2517,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -6928,7 +6970,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3333,
+            "repo_stars": 3334,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7376,7 +7418,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181588,
+            "repo_stars": 181607,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7852,7 +7894,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5351,
+            "repo_stars": 5354,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -8160,7 +8202,7 @@
             ]
         },
         "leanflutter/window_manager": {
-            "repo_stars": 850,
+            "repo_stars": 849,
             "repo_link": "https://github.com/leanflutter/window_manager",
             "repo_description": "The window_manager plugin provides comprehensive window management capabilities for Flutter desktop applications, enabling full control over window size, position, appearance, close behavior, and listening to events.",
             "prs": [
