@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-05T11:24:46+00:00",
+    "generated_at": "2026-12-06T11:16:16+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -659,7 +659,7 @@
             "link": "https://github.com/abdelaziz-mahdy/iptv_player",
             "description": "IPTV player for Android (phone + TV) and desktop \u2014 Xtream Codes, M3U/M3U8, XMLTV EPG, libmpv (fvp) playback. Flutter.",
             "stars": 0,
-            "forks": 0,
+            "forks": 1,
             "language": "Dart",
             "topics": [],
             "updated_at": "2026-10-25T17:58:56Z",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1861,
-            "forks": 544,
+            "forks": 545,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 62,
-            "forks": 105,
+            "forks": 106,
             "language": "Nix",
             "topics": [
                 "build",
@@ -6564,7 +6564,7 @@
             ]
         },
         "wyrindev/flutter-media-session": {
-            "repo_stars": 4,
+            "repo_stars": 5,
             "repo_link": "https://github.com/wyrindev/flutter-media-session",
             "repo_description": "Flutter plugin for native media session & lock screen controls",
             "prs": [
@@ -6655,7 +6655,7 @@
             ]
         },
         "petercinibulk/envied": {
-            "repo_stars": 231,
+            "repo_stars": 232,
             "repo_link": "https://github.com/petercinibulk/envied",
             "repo_description": "Handles environment variables in dart from a .env file.",
             "prs": [
@@ -6956,7 +6956,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2517,
+            "repo_stars": 2520,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -6970,7 +6970,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3334,
+            "repo_stars": 3335,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7418,7 +7418,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181607,
+            "repo_stars": 181625,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7894,7 +7894,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5354,
+            "repo_stars": 5351,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -7936,7 +7936,7 @@
             ]
         },
         "vicajilau/flutter_file_picker": {
-            "repo_stars": 1575,
+            "repo_stars": 1574,
             "repo_link": "https://github.com/vicajilau/flutter_file_picker",
             "repo_description": "File picker plugin for Flutter, compatible with mobile (iOS & Android), Web, Desktop (Mac, Linux, Windows) platforms with Flutter Go support.",
             "prs": [
