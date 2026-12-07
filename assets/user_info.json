@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-06T11:16:16+00:00",
+    "generated_at": "2026-12-07T12:30:52+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1181,7 +1181,7 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1861,
+            "stars": 1860,
             "forks": 545,
             "language": "Dart",
             "topics": [
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-03T13:58:38Z",
+            "updated_at": "2026-12-07T03:24:06Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -6704,7 +6704,7 @@
             ]
         },
         "serverpod/relic": {
-            "repo_stars": 150,
+            "repo_stars": 151,
             "repo_link": "https://github.com/serverpod/relic",
             "repo_description": "A high-performance web server framework inspired by Shelf. Relic provides a robust, type-safe, and efficient foundation for building scalable web services.",
             "prs": [
@@ -6725,7 +6725,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5215,
+            "repo_stars": 5216,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6956,7 +6956,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2520,
+            "repo_stars": 2523,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -6970,7 +6970,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3335,
+            "repo_stars": 3334,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7418,7 +7418,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181625,
+            "repo_stars": 181653,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7488,7 +7488,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1861,
+            "repo_stars": 1860,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -7894,7 +7894,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5351,
+            "repo_stars": 5352,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
