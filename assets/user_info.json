@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-10T17:34:46+00:00",
+    "generated_at": "2026-12-11T18:55:45+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1862,
-            "forks": 547,
+            "forks": 549,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-10T12:23:52Z",
+            "updated_at": "2026-12-11T11:32:24Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -6711,7 +6711,7 @@
             ]
         },
         "serverpod/relic": {
-            "repo_stars": 151,
+            "repo_stars": 152,
             "repo_link": "https://github.com/serverpod/relic",
             "repo_description": "A high-performance web server framework inspired by Shelf. Relic provides a robust, type-safe, and efficient foundation for building scalable web services.",
             "prs": [
@@ -6732,7 +6732,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5221,
+            "repo_stars": 5219,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6963,7 +6963,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2524,
+            "repo_stars": 2525,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -6977,7 +6977,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3335,
+            "repo_stars": 3334,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7082,7 +7082,7 @@
             ]
         },
         "kekko7072/flutter_local_ai": {
-            "repo_stars": 52,
+            "repo_stars": 53,
             "repo_link": "https://github.com/kekko7072/flutter_local_ai",
             "repo_description": "Flutter package for local AI inference using native OS APIs - iOS Foundation Models, Android   ML Kit GenAI, and Windows AI APIs. Zero model downloads required.",
             "prs": [
@@ -7425,7 +7425,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181638,
+            "repo_stars": 181640,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7943,7 +7943,7 @@
             ]
         },
         "vicajilau/flutter_file_picker": {
-            "repo_stars": 1575,
+            "repo_stars": 1576,
             "repo_link": "https://github.com/vicajilau/flutter_file_picker",
             "repo_description": "File picker plugin for Flutter, compatible with mobile (iOS & Android), Web, Desktop (Mac, Linux, Windows) platforms with Flutter Go support.",
             "prs": [
@@ -8321,7 +8321,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17700,
+            "repo_stars": 17699,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
