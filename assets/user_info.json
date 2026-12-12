@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-11T18:55:45+00:00",
+    "generated_at": "2026-12-12T17:37:18+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 62,
-            "forks": 106,
+            "forks": 107,
             "language": "Nix",
             "topics": [
                 "build",
@@ -6732,7 +6732,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5219,
+            "repo_stars": 5222,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6963,7 +6963,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2525,
+            "repo_stars": 2526,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7425,7 +7425,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181640,
+            "repo_stars": 181595,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7943,7 +7943,7 @@
             ]
         },
         "vicajilau/flutter_file_picker": {
-            "repo_stars": 1576,
+            "repo_stars": 1575,
             "repo_link": "https://github.com/vicajilau/flutter_file_picker",
             "repo_description": "File picker plugin for Flutter, compatible with mobile (iOS & Android), Web, Desktop (Mac, Linux, Windows) platforms with Flutter Go support.",
             "prs": [
@@ -8076,7 +8076,7 @@
             ]
         },
         "fastforgedev/fastforge": {
-            "repo_stars": 1153,
+            "repo_stars": 1155,
             "repo_link": "https://github.com/fastforgedev/fastforge",
             "repo_description": "Ship every app faster to your users \u2014 Build, package, and publish with one clear configuration. Target popular distribution formats and app stores while fitting naturally into your CI/CD pipeline.",
             "prs": [
