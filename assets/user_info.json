@@ -1,11 +1,26 @@
 {
-    "generated_at": "2026-12-12T17:37:18+00:00",
+    "generated_at": "2026-12-13T16:55:41+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
     "image_url": "https://avatars.githubusercontent.com/u/25157308?u=c38336b33da17ac441897b8095c9a1d338576458&v=4",
     "profile_url": "https://github.com/abdelaziz-mahdy",
     "repos": [
+        {
+            "name": "backend-benchmark",
+            "full_name": "abdelaziz-mahdy/backend-benchmark",
+            "owner": "abdelaziz-mahdy",
+            "link": "https://github.com/abdelaziz-mahdy/backend-benchmark",
+            "description": " This resource compares backend technologies with benchmarks on write/read operations and static endpoint requests, aiding in selecting the best framework based on speed and load handling.",
+            "stars": 8,
+            "forks": 1,
+            "language": "TypeScript",
+            "topics": [],
+            "updated_at": "2026-12-13T02:28:53Z",
+            "archived": false,
+            "is_organization": false,
+            "demo_url": "https://abdelaziz-mahdy.github.io/backend-benchmark/"
+        },
         {
             "name": "bouncy_ball_physics",
             "full_name": "abdelaziz-mahdy/bouncy_ball_physics",
@@ -690,21 +705,6 @@
             "demo_url": "https://abdelaziz-mahdy.github.io/rewind/"
         },
         {
-            "name": "backend-benchmark",
-            "full_name": "abdelaziz-mahdy/backend-benchmark",
-            "owner": "abdelaziz-mahdy",
-            "link": "https://github.com/abdelaziz-mahdy/backend-benchmark",
-            "description": " This resource compares backend technologies with benchmarks on write/read operations and static endpoint requests, aiding in selecting the best framework based on speed and load handling.",
-            "stars": 8,
-            "forks": 1,
-            "language": "Dart",
-            "topics": [],
-            "updated_at": "2026-10-05T23:31:54Z",
-            "archived": false,
-            "is_organization": false,
-            "demo_url": "https://abdelaziz-mahdy.github.io/backend-benchmark/"
-        },
-        {
             "name": "executorch_flutter_models",
             "full_name": "abdelaziz-mahdy/executorch_flutter_models",
             "owner": "abdelaziz-mahdy",
@@ -1181,8 +1181,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1862,
-            "forks": 549,
+            "stars": 1863,
+            "forks": 550,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-11T11:32:24Z",
+            "updated_at": "2026-12-12T22:31:34Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -6732,7 +6732,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5222,
+            "repo_stars": 5224,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6963,7 +6963,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2526,
+            "repo_stars": 2528,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -6977,7 +6977,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3334,
+            "repo_stars": 3335,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7425,7 +7425,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181595,
+            "repo_stars": 181607,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7495,7 +7495,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1862,
+            "repo_stars": 1863,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -8090,7 +8090,7 @@
             ]
         },
         "justfoolingaround/animdl": {
-            "repo_stars": 1526,
+            "repo_stars": 1527,
             "repo_link": "https://github.com/justfoolingaround/animdl",
             "repo_description": "A highly efficient, fast, powerful and light-weight anime downloader and streamer for your favorite anime.",
             "prs": [
@@ -8195,7 +8195,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12844,
+            "repo_stars": 12843,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8321,7 +8321,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17699,
+            "repo_stars": 17698,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
