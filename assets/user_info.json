@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-16T13:53:15+00:00",
+    "generated_at": "2026-12-17T09:08:07+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1181,8 +1181,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1864,
-            "forks": 555,
+            "stars": 1865,
+            "forks": 557,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-16T03:21:45Z",
+            "updated_at": "2026-12-17T02:33:43Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 62,
-            "forks": 108,
+            "forks": 109,
             "language": "Nix",
             "topics": [
                 "build",
@@ -6732,7 +6732,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5229,
+            "repo_stars": 5232,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -6963,7 +6963,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2532,
+            "repo_stars": 2535,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7243,7 +7243,7 @@
             ]
         },
         "rainyl/opencv_dart": {
-            "repo_stars": 253,
+            "repo_stars": 254,
             "repo_link": "https://github.com/rainyl/opencv_dart",
             "repo_description": "OpenCV bindings for Dart language and Flutter. Support Asynchronous Now!",
             "prs": [
@@ -7425,7 +7425,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181633,
+            "repo_stars": 181654,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7495,7 +7495,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1864,
+            "repo_stars": 1865,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -7901,7 +7901,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5357,
+            "repo_stars": 5356,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -7999,7 +7999,7 @@
             ]
         },
         "rainyl/awesome-opencv_dart": {
-            "repo_stars": 16,
+            "repo_stars": 17,
             "repo_link": "https://github.com/rainyl/awesome-opencv_dart",
             "repo_description": "Examples of opencv_dart",
             "prs": [
@@ -8195,7 +8195,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12844,
+            "repo_stars": 12842,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8209,7 +8209,7 @@
             ]
         },
         "leanflutter/window_manager": {
-            "repo_stars": 849,
+            "repo_stars": 850,
             "repo_link": "https://github.com/leanflutter/window_manager",
             "repo_description": "The window_manager plugin provides comprehensive window management capabilities for Flutter desktop applications, enabling full control over window size, position, appearance, close behavior, and listening to events.",
             "prs": [
