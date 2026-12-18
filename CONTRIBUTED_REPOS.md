@@ -83,6 +83,7 @@
 
 ## External
 
+- [foam-foundation/FOAM-LSP](https://github.com/foam-foundation/FOAM-LSP)
 - [foam-foundation/foam3](https://github.com/foam-foundation/foam3)
 - [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
 - [petercinibulk/envied](https://github.com/petercinibulk/envied)
@@ -95,7 +96,6 @@
 - [isoos/postgresql-dart](https://github.com/isoos/postgresql-dart)
 - [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart)
 - [kekko7072/flutter_local_ai](https://github.com/kekko7072/flutter_local_ai)
-- [foam-foundation/FOAM-LSP](https://github.com/foam-foundation/FOAM-LSP)
 - [rainyl/opencv_dart](https://github.com/rainyl/opencv_dart)
 - [flutter/flutter](https://github.com/flutter/flutter)
 - [agentcathq/webmcp-react](https://github.com/agentcathq/webmcp-react)
