@@ -1,11 +1,33 @@
 {
-    "generated_at": "2026-12-19T08:50:03+00:00",
+    "generated_at": "2026-12-20T08:56:04+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
     "image_url": "https://avatars.githubusercontent.com/u/25157308?u=c38336b33da17ac441897b8095c9a1d338576458&v=4",
     "profile_url": "https://github.com/abdelaziz-mahdy",
     "repos": [
+        {
+            "name": "rewind",
+            "full_name": "abdelaziz-mahdy/rewind",
+            "owner": "abdelaziz-mahdy",
+            "link": "https://github.com/abdelaziz-mahdy/rewind",
+            "description": "Open-source instant-replay & automatic game-clip capture for macOS and Windows \u2014 the ShadowPlay/Medal experience, GPLv3. Flutter UI + embedded libobs.",
+            "stars": 2,
+            "forks": 0,
+            "language": "Dart",
+            "topics": [
+                "flutter",
+                "game-capture",
+                "gplv3",
+                "instant-replay",
+                "libobs",
+                "macos"
+            ],
+            "updated_at": "2026-12-19T10:34:57Z",
+            "archived": false,
+            "is_organization": false,
+            "demo_url": "https://abdelaziz-mahdy.github.io/rewind/"
+        },
         {
             "name": "backend-benchmark",
             "full_name": "abdelaziz-mahdy/backend-benchmark",
@@ -683,28 +705,6 @@
             "demo_url": null
         },
         {
-            "name": "rewind",
-            "full_name": "abdelaziz-mahdy/rewind",
-            "owner": "abdelaziz-mahdy",
-            "link": "https://github.com/abdelaziz-mahdy/rewind",
-            "description": "Open-source instant-replay & automatic game-clip capture for macOS and Windows \u2014 the ShadowPlay/Medal experience, GPLv3. Flutter UI + embedded libobs.",
-            "stars": 1,
-            "forks": 0,
-            "language": "Dart",
-            "topics": [
-                "flutter",
-                "game-capture",
-                "gplv3",
-                "instant-replay",
-                "libobs",
-                "macos"
-            ],
-            "updated_at": "2026-10-18T14:57:28Z",
-            "archived": false,
-            "is_organization": false,
-            "demo_url": "https://abdelaziz-mahdy.github.io/rewind/"
-        },
-        {
             "name": "executorch_flutter_models",
             "full_name": "abdelaziz-mahdy/executorch_flutter_models",
             "owner": "abdelaziz-mahdy",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1865,
-            "forks": 561,
+            "forks": 563,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1243,6 +1243,20 @@
         }
     ],
     "pull_requests": {
+        "nestjs/nest": {
+            "repo_stars": 77296,
+            "repo_link": "https://github.com/nestjs/nest",
+            "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
+            "prs": [
+                {
+                    "title": "fix(core): keep the late stream release off a per-request weakmap",
+                    "link": "https://github.com/nestjs/nest/pull/18965",
+                    "state": "open",
+                    "created_at": "2026-12-19T16:58:03Z",
+                    "merged_at": null
+                }
+            ]
+        },
         "foam-foundation/FOAM-LSP": {
             "repo_stars": 0,
             "repo_link": "https://github.com/foam-foundation/FOAM-LSP",
@@ -6942,7 +6956,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5240,
+            "repo_stars": 5246,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -7488,7 +7502,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181714,
+            "repo_stars": 181739,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -8286,7 +8300,7 @@
             ]
         },
         "Hexer10/youtube_explode_dart": {
-            "repo_stars": 423,
+            "repo_stars": 424,
             "repo_link": "https://github.com/Hexer10/youtube_explode_dart",
             "repo_description": "Dart library to interact with many Youtube APIs",
             "prs": [
@@ -8384,7 +8398,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17698,
+            "repo_stars": 17699,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
