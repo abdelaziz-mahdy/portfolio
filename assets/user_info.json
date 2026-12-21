@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-20T08:56:04+00:00",
+    "generated_at": "2026-12-21T09:58:14+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1865,
-            "forks": 563,
+            "forks": 562,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-17T02:33:43Z",
+            "updated_at": "2026-12-21T07:41:31Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1244,16 +1244,16 @@
     ],
     "pull_requests": {
         "nestjs/nest": {
-            "repo_stars": 77296,
+            "repo_stars": 77305,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
                 {
                     "title": "fix(core): keep the late stream release off a per-request weakmap",
                     "link": "https://github.com/nestjs/nest/pull/18965",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-19T16:58:03Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T07:19:12Z"
                 }
             ]
         },
@@ -6935,7 +6935,7 @@
             ]
         },
         "serverpod/relic": {
-            "repo_stars": 152,
+            "repo_stars": 153,
             "repo_link": "https://github.com/serverpod/relic",
             "repo_description": "A high-performance web server framework inspired by Shelf. Relic provides a robust, type-safe, and efficient foundation for building scalable web services.",
             "prs": [
@@ -6956,7 +6956,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5246,
+            "repo_stars": 5248,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -7108,7 +7108,7 @@
                     "merged_at": "2026-11-15T09:00:58Z"
                 },
                 {
-                    "title": "android: don't touch a deleted player from surfaceDestroyed",
+                    "title": "android: don't touch a deleted player from SurfaceView callbacks",
                     "link": "https://github.com/wang-bin/fvp/pull/418",
                     "state": "open",
                     "created_at": "2026-11-15T02:00:15Z",
@@ -7187,7 +7187,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2541,
+            "repo_stars": 2543,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7201,7 +7201,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3335,
+            "repo_stars": 3336,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7257,7 +7257,7 @@
             ]
         },
         "isoos/postgresql-dart": {
-            "repo_stars": 161,
+            "repo_stars": 162,
             "repo_link": "https://github.com/isoos/postgresql-dart",
             "repo_description": "Dart PostgreSQL driver: supports extended query format, binary protocol and statement reuse.",
             "prs": [
@@ -7278,7 +7278,7 @@
             ]
         },
         "simolus3/sqlite3.dart": {
-            "repo_stars": 304,
+            "repo_stars": 303,
             "repo_link": "https://github.com/simolus3/sqlite3.dart",
             "repo_description": "sqlite3 bindings for Dart",
             "prs": [
@@ -7320,7 +7320,7 @@
             ]
         },
         "rainyl/opencv_dart": {
-            "repo_stars": 254,
+            "repo_stars": 255,
             "repo_link": "https://github.com/rainyl/opencv_dart",
             "repo_description": "OpenCV bindings for Dart language and Flutter. Support Asynchronous Now!",
             "prs": [
@@ -7502,7 +7502,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181739,
+            "repo_stars": 181743,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7978,7 +7978,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5360,
+            "repo_stars": 5361,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -8153,7 +8153,7 @@
             ]
         },
         "fastforgedev/fastforge": {
-            "repo_stars": 1157,
+            "repo_stars": 1158,
             "repo_link": "https://github.com/fastforgedev/fastforge",
             "repo_description": "Ship every app faster to your users \u2014 Build, package, and publish with one clear configuration. Target popular distribution formats and app stores while fitting naturally into your CI/CD pipeline.",
             "prs": [
@@ -8272,7 +8272,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12840,
+            "repo_stars": 12838,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8398,7 +8398,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17699,
+            "repo_stars": 17698,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
