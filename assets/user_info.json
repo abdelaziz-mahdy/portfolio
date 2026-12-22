@@ -1,11 +1,26 @@
 {
-    "generated_at": "2026-12-21T09:58:14+00:00",
+    "generated_at": "2026-12-22T09:45:15+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
     "image_url": "https://avatars.githubusercontent.com/u/25157308?u=c38336b33da17ac441897b8095c9a1d338576458&v=4",
     "profile_url": "https://github.com/abdelaziz-mahdy",
     "repos": [
+        {
+            "name": "flutter_meedu_videoplayer",
+            "full_name": "abdelaziz-mahdy/flutter_meedu_videoplayer",
+            "owner": "abdelaziz-mahdy",
+            "link": "https://github.com/abdelaziz-mahdy/flutter_meedu_videoplayer",
+            "description": "Cross-Platform Video Player for flutter",
+            "stars": 198,
+            "forks": 84,
+            "language": "Dart",
+            "topics": [],
+            "updated_at": "2026-12-22T03:08:16Z",
+            "archived": false,
+            "is_organization": false,
+            "demo_url": "https://abdelaziz-mahdy.github.io/flutter_meedu_videoplayer/"
+        },
         {
             "name": "rewind",
             "full_name": "abdelaziz-mahdy/rewind",
@@ -166,21 +181,6 @@
             "archived": false,
             "is_organization": false,
             "demo_url": null
-        },
-        {
-            "name": "flutter_meedu_videoplayer",
-            "full_name": "abdelaziz-mahdy/flutter_meedu_videoplayer",
-            "owner": "abdelaziz-mahdy",
-            "link": "https://github.com/abdelaziz-mahdy/flutter_meedu_videoplayer",
-            "description": "Cross-Platform Video Player for flutter",
-            "stars": 197,
-            "forks": 84,
-            "language": "Dart",
-            "topics": [],
-            "updated_at": "2026-11-08T01:15:19Z",
-            "archived": false,
-            "is_organization": false,
-            "demo_url": "https://abdelaziz-mahdy.github.io/flutter_meedu_videoplayer/"
         },
         {
             "name": "connect4_python",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1865,
-            "forks": 562,
+            "forks": 564,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 62,
-            "forks": 109,
+            "forks": 110,
             "language": "Nix",
             "topics": [
                 "build",
@@ -1243,8 +1243,155 @@
         }
     ],
     "pull_requests": {
+        "pytorch/executorch": {
+            "repo_stars": 5250,
+            "repo_link": "https://github.com/pytorch/executorch",
+            "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
+            "prs": [
+                {
+                    "title": "[ET-WebGPU] Keep integer math, broadcasting comparisons and cropping on CPU",
+                    "link": "https://github.com/pytorch/executorch/pull/27161",
+                    "state": "open",
+                    "created_at": "2026-12-22T02:13:01Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[ET-WebGPU] Reject force_fp16 in the WebGPU partitioner",
+                    "link": "https://github.com/pytorch/executorch/pull/27159",
+                    "state": "open",
+                    "created_at": "2026-12-22T01:48:39Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[Wasm] Let the tokenizer bindings load HF and Tekken tokenizers",
+                    "link": "https://github.com/pytorch/executorch/pull/25103",
+                    "state": "merged",
+                    "created_at": "2026-11-15T14:17:13Z",
+                    "merged_at": "2026-12-10T08:29:35Z"
+                },
+                {
+                    "title": "[LLM runner] Keep stop() requests made during prefill",
+                    "link": "https://github.com/pytorch/executorch/pull/25101",
+                    "state": "open",
+                    "created_at": "2026-11-15T14:12:04Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Metal backend: free only the destroyed delegate's memory",
+                    "link": "https://github.com/pytorch/executorch/pull/24782",
+                    "state": "open",
+                    "created_at": "2026-11-08T21:54:51Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[ET-WebGPU] Keep fp16 nodes on CPU",
+                    "link": "https://github.com/pytorch/executorch/pull/24781",
+                    "state": "merged",
+                    "created_at": "2026-11-08T19:37:27Z",
+                    "merged_at": "2026-12-10T08:33:31Z"
+                },
+                {
+                    "title": "Metal backend: keep non-packed views in their parent's buffer",
+                    "link": "https://github.com/pytorch/executorch/pull/22984",
+                    "state": "open",
+                    "created_at": "2026-09-22T00:03:01Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Metal backend: restore the thread qualifiers in the 4-bit matmul shader",
+                    "link": "https://github.com/pytorch/executorch/pull/22982",
+                    "state": "merged",
+                    "created_at": "2026-09-22T00:02:44Z",
+                    "merged_at": "2026-09-22T14:59:54Z"
+                },
+                {
+                    "title": "Metal backend: bind offset views to their parent's buffer instead of aliasing it",
+                    "link": "https://github.com/pytorch/executorch/pull/22957",
+                    "state": "open",
+                    "created_at": "2026-09-20T02:04:08Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Metal backend: stop tracking blob memory once a model is destroyed",
+                    "link": "https://github.com/pytorch/executorch/pull/22954",
+                    "state": "merged",
+                    "created_at": "2026-09-20T01:23:30Z",
+                    "merged_at": "2026-09-21T15:26:29Z"
+                },
+                {
+                    "title": "Metal backend: honor channels-last strides in conv2d",
+                    "link": "https://github.com/pytorch/executorch/pull/22952",
+                    "state": "merged",
+                    "created_at": "2026-09-20T01:23:17Z",
+                    "merged_at": "2026-09-23T16:27:05Z"
+                },
+                {
+                    "title": "Support addmm and split_copy in the Metal (AOTI) backend",
+                    "link": "https://github.com/pytorch/executorch/pull/19924",
+                    "state": "merged",
+                    "created_at": "2026-06-01T23:23:41Z",
+                    "merged_at": "2026-08-27T00:56:32Z"
+                },
+                {
+                    "title": "[ET-VK] Fix VMA assertion crash: test_host_cached_available returns bool instead of VmaAllocationCreateFlags",
+                    "link": "https://github.com/pytorch/executorch/pull/18699",
+                    "state": "closed",
+                    "created_at": "2026-04-04T03:45:11Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[ET-VK] Fix VMA assertion crash: test_host_cached_available returns bool instead of VmaAllocationCreateFlags",
+                    "link": "https://github.com/pytorch/executorch/pull/18697",
+                    "state": "closed",
+                    "created_at": "2026-04-04T02:40:11Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[ET-VK] Serialize prepack dispatches on PowerVR GPUs",
+                    "link": "https://github.com/pytorch/executorch/pull/17468",
+                    "state": "closed",
+                    "created_at": "2026-02-15T03:26:17Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[ET-VK] Use direct buffer-to-image copy for 1D tensor prepacking",
+                    "link": "https://github.com/pytorch/executorch/pull/17467",
+                    "state": "closed",
+                    "created_at": "2026-02-14T23:02:07Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "[ET-VK] Prevent decomposition of activation ops with native shaders",
+                    "link": "https://github.com/pytorch/executorch/pull/17361",
+                    "state": "open",
+                    "created_at": "2026-02-11T00:06:26Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Initial PowerVR GPU support for Vulkan backend",
+                    "link": "https://github.com/pytorch/executorch/pull/17323",
+                    "state": "closed",
+                    "created_at": "2026-02-10T03:33:24Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Fix Vulkan texture tensor UBO budget overflow",
+                    "link": "https://github.com/pytorch/executorch/pull/17294",
+                    "state": "merged",
+                    "created_at": "2026-02-08T00:04:58Z",
+                    "merged_at": "2026-02-09T21:06:04Z"
+                },
+                {
+                    "title": "Add null pointer check in XNNWeightsCache::look_up_or_insert",
+                    "link": "https://github.com/pytorch/executorch/pull/16242",
+                    "state": "closed",
+                    "created_at": "2025-12-14T23:59:29Z",
+                    "merged_at": null
+                }
+            ]
+        },
         "nestjs/nest": {
-            "repo_stars": 77305,
+            "repo_stars": 77335,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -1265,65 +1412,65 @@
                 {
                     "title": "Add foam_journal_values: the effective value of one property per journal row",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/51",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:18Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T21:05:02Z"
                 },
                 {
                     "title": "MCP tools: describe each tool by the question it answers",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/50",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:15Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T21:04:52Z"
                 },
                 {
                     "title": "find-references: list hand-written .java classes that extend or implement the target",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/49",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:13Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T21:04:44Z"
                 },
                 {
                     "title": "CLI: a faster cold first call, member usages by name, and a prune for the fact store",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/48",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:11Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T21:00:35Z"
                 },
                 {
                     "title": "A one-shot CLI for worktrees, answered from content-keyed facts shared by every worktree",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/47",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:09Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T21:00:22Z"
                 },
                 {
                     "title": "One resident LSP per project, shared by every session",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/46",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:06Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T21:00:13Z"
                 },
                 {
                     "title": "Parse a cold start's files in forked workers",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/45",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:04Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T20:59:58Z"
                 },
                 {
                     "title": "Cache the file index, jrl and services harvests on disk; build the usage indexes while idle",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/44",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:45:02Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T20:47:24Z"
                 },
                 {
                     "title": "Cache the usage index's per-file harvest on disk, keyed by mtime",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/43",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-18T03:44:59Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-21T20:46:54Z"
                 },
                 {
                     "title": "Show which permissions a property needs, in hover, inlay hints, tokens and a foam_permissions MCP tool",
@@ -6955,139 +7102,6 @@
                 }
             ]
         },
-        "pytorch/executorch": {
-            "repo_stars": 5248,
-            "repo_link": "https://github.com/pytorch/executorch",
-            "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
-            "prs": [
-                {
-                    "title": "[Wasm] Let the tokenizer bindings load HF and Tekken tokenizers",
-                    "link": "https://github.com/pytorch/executorch/pull/25103",
-                    "state": "merged",
-                    "created_at": "2026-11-15T14:17:13Z",
-                    "merged_at": "2026-12-10T08:29:35Z"
-                },
-                {
-                    "title": "[LLM runner] Keep stop() requests made during prefill",
-                    "link": "https://github.com/pytorch/executorch/pull/25101",
-                    "state": "open",
-                    "created_at": "2026-11-15T14:12:04Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "Metal backend: free only the destroyed delegate's memory",
-                    "link": "https://github.com/pytorch/executorch/pull/24782",
-                    "state": "open",
-                    "created_at": "2026-11-08T21:54:51Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "[ET-WebGPU] Keep fp16 nodes on CPU",
-                    "link": "https://github.com/pytorch/executorch/pull/24781",
-                    "state": "merged",
-                    "created_at": "2026-11-08T19:37:27Z",
-                    "merged_at": "2026-12-10T08:33:31Z"
-                },
-                {
-                    "title": "Metal backend: keep non-packed views in their parent's buffer",
-                    "link": "https://github.com/pytorch/executorch/pull/22984",
-                    "state": "open",
-                    "created_at": "2026-09-22T00:03:01Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "Metal backend: restore the thread qualifiers in the 4-bit matmul shader",
-                    "link": "https://github.com/pytorch/executorch/pull/22982",
-                    "state": "merged",
-                    "created_at": "2026-09-22T00:02:44Z",
-                    "merged_at": "2026-09-22T14:59:54Z"
-                },
-                {
-                    "title": "Metal backend: bind offset views to their parent's buffer instead of aliasing it",
-                    "link": "https://github.com/pytorch/executorch/pull/22957",
-                    "state": "open",
-                    "created_at": "2026-09-20T02:04:08Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "Metal backend: stop tracking blob memory once a model is destroyed",
-                    "link": "https://github.com/pytorch/executorch/pull/22954",
-                    "state": "merged",
-                    "created_at": "2026-09-20T01:23:30Z",
-                    "merged_at": "2026-09-21T15:26:29Z"
-                },
-                {
-                    "title": "Metal backend: honor channels-last strides in conv2d",
-                    "link": "https://github.com/pytorch/executorch/pull/22952",
-                    "state": "merged",
-                    "created_at": "2026-09-20T01:23:17Z",
-                    "merged_at": "2026-09-23T16:27:05Z"
-                },
-                {
-                    "title": "Support addmm and split_copy in the Metal (AOTI) backend",
-                    "link": "https://github.com/pytorch/executorch/pull/19924",
-                    "state": "merged",
-                    "created_at": "2026-06-01T23:23:41Z",
-                    "merged_at": "2026-08-27T00:56:32Z"
-                },
-                {
-                    "title": "[ET-VK] Fix VMA assertion crash: test_host_cached_available returns bool instead of VmaAllocationCreateFlags",
-                    "link": "https://github.com/pytorch/executorch/pull/18699",
-                    "state": "closed",
-                    "created_at": "2026-04-04T03:45:11Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "[ET-VK] Fix VMA assertion crash: test_host_cached_available returns bool instead of VmaAllocationCreateFlags",
-                    "link": "https://github.com/pytorch/executorch/pull/18697",
-                    "state": "closed",
-                    "created_at": "2026-04-04T02:40:11Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "[ET-VK] Serialize prepack dispatches on PowerVR GPUs",
-                    "link": "https://github.com/pytorch/executorch/pull/17468",
-                    "state": "closed",
-                    "created_at": "2026-02-15T03:26:17Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "[ET-VK] Use direct buffer-to-image copy for 1D tensor prepacking",
-                    "link": "https://github.com/pytorch/executorch/pull/17467",
-                    "state": "closed",
-                    "created_at": "2026-02-14T23:02:07Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "[ET-VK] Prevent decomposition of activation ops with native shaders",
-                    "link": "https://github.com/pytorch/executorch/pull/17361",
-                    "state": "open",
-                    "created_at": "2026-02-11T00:06:26Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "Initial PowerVR GPU support for Vulkan backend",
-                    "link": "https://github.com/pytorch/executorch/pull/17323",
-                    "state": "closed",
-                    "created_at": "2026-02-10T03:33:24Z",
-                    "merged_at": null
-                },
-                {
-                    "title": "Fix Vulkan texture tensor UBO budget overflow",
-                    "link": "https://github.com/pytorch/executorch/pull/17294",
-                    "state": "merged",
-                    "created_at": "2026-02-08T00:04:58Z",
-                    "merged_at": "2026-02-09T21:06:04Z"
-                },
-                {
-                    "title": "Add null pointer check in XNNWeightsCache::look_up_or_insert",
-                    "link": "https://github.com/pytorch/executorch/pull/16242",
-                    "state": "closed",
-                    "created_at": "2025-12-14T23:59:29Z",
-                    "merged_at": null
-                }
-            ]
-        },
         "wang-bin/fvp": {
             "repo_stars": 370,
             "repo_link": "https://github.com/wang-bin/fvp",
@@ -7187,7 +7201,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2543,
+            "repo_stars": 2546,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7201,7 +7215,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3336,
+            "repo_stars": 3337,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7502,7 +7516,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181743,
+            "repo_stars": 181764,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -8398,7 +8412,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17698,
+            "repo_stars": 17697,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [

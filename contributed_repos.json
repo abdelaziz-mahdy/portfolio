@@ -1,6 +1,10 @@
 {
     "owned": [
         {
+            "name": "abdelaziz-mahdy/flutter_meedu_videoplayer",
+            "link": "https://github.com/abdelaziz-mahdy/flutter_meedu_videoplayer"
+        },
+        {
             "name": "abdelaziz-mahdy/rewind",
             "link": "https://github.com/abdelaziz-mahdy/rewind"
         },
@@ -39,10 +43,6 @@
         {
             "name": "abdelaziz-mahdy/dart_mal_api",
             "link": "https://github.com/abdelaziz-mahdy/dart_mal_api"
-        },
-        {
-            "name": "abdelaziz-mahdy/flutter_meedu_videoplayer",
-            "link": "https://github.com/abdelaziz-mahdy/flutter_meedu_videoplayer"
         },
         {
             "name": "abdelaziz-mahdy/connect4_python",
@@ -315,6 +315,10 @@
     ],
     "external": [
         {
+            "name": "pytorch/executorch",
+            "link": "https://github.com/pytorch/executorch"
+        },
+        {
             "name": "nestjs/nest",
             "link": "https://github.com/nestjs/nest"
         },
@@ -341,10 +345,6 @@
         {
             "name": "serverpod/relic",
             "link": "https://github.com/serverpod/relic"
-        },
-        {
-            "name": "pytorch/executorch",
-            "link": "https://github.com/pytorch/executorch"
         },
         {
             "name": "wang-bin/fvp",
