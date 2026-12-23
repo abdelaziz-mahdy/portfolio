@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-22T09:45:15+00:00",
+    "generated_at": "2026-12-23T09:27:23+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -12,14 +12,35 @@
             "owner": "abdelaziz-mahdy",
             "link": "https://github.com/abdelaziz-mahdy/flutter_meedu_videoplayer",
             "description": "Cross-Platform Video Player for flutter",
-            "stars": 198,
-            "forks": 84,
+            "stars": 197,
+            "forks": 83,
             "language": "Dart",
             "topics": [],
-            "updated_at": "2026-12-22T03:08:16Z",
+            "updated_at": "2026-12-23T05:29:40Z",
             "archived": false,
             "is_organization": false,
             "demo_url": "https://abdelaziz-mahdy.github.io/flutter_meedu_videoplayer/"
+        },
+        {
+            "name": "space_shooter",
+            "full_name": "abdelaziz-mahdy/space_shooter",
+            "owner": "abdelaziz-mahdy",
+            "link": "https://github.com/abdelaziz-mahdy/space_shooter",
+            "description": "Roguelike space shooter built with Flutter and Flame. Play it in the browser on GitHub Pages.",
+            "stars": 4,
+            "forks": 1,
+            "language": "Dart",
+            "topics": [
+                "flame",
+                "flutter",
+                "game",
+                "roguelike",
+                "space-shooter"
+            ],
+            "updated_at": "2026-12-23T05:18:42Z",
+            "archived": false,
+            "is_organization": false,
+            "demo_url": "https://abdelaziz-mahdy.github.io/space_shooter/"
         },
         {
             "name": "rewind",
@@ -602,27 +623,6 @@
             "demo_url": "https://abdelaziz-mahdy.github.io/Nearby-Roulette/"
         },
         {
-            "name": "space_shooter",
-            "full_name": "abdelaziz-mahdy/space_shooter",
-            "owner": "abdelaziz-mahdy",
-            "link": "https://github.com/abdelaziz-mahdy/space_shooter",
-            "description": "Roguelike space shooter built with Flutter and Flame. Play it in the browser on GitHub Pages.",
-            "stars": 3,
-            "forks": 1,
-            "language": "Dart",
-            "topics": [
-                "flame",
-                "flutter",
-                "game",
-                "roguelike",
-                "space-shooter"
-            ],
-            "updated_at": "2026-11-08T01:14:31Z",
-            "archived": false,
-            "is_organization": false,
-            "demo_url": "https://abdelaziz-mahdy.github.io/space_shooter/"
-        },
-        {
             "name": "dicom_rs",
             "full_name": "abdelaziz-mahdy/dicom_rs",
             "owner": "abdelaziz-mahdy",
@@ -1181,8 +1181,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1865,
-            "forks": 564,
+            "stars": 1864,
+            "forks": 563,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-21T07:41:31Z",
+            "updated_at": "2026-12-23T05:29:39Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 62,
-            "forks": 110,
+            "forks": 111,
             "language": "Nix",
             "topics": [
                 "build",
@@ -1244,7 +1244,7 @@
     ],
     "pull_requests": {
         "pytorch/executorch": {
-            "repo_stars": 5250,
+            "repo_stars": 5252,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1391,7 +1391,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77335,
+            "repo_stars": 77355,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7033,7 +7033,7 @@
             ]
         },
         "petercinibulk/envied": {
-            "repo_stars": 233,
+            "repo_stars": 232,
             "repo_link": "https://github.com/petercinibulk/envied",
             "repo_description": "Handles environment variables in dart from a .env file.",
             "prs": [
@@ -7103,7 +7103,7 @@
             ]
         },
         "wang-bin/fvp": {
-            "repo_stars": 370,
+            "repo_stars": 371,
             "repo_link": "https://github.com/wang-bin/fvp",
             "repo_description": "Flutter video player plugin for all desktop+mobile platforms. download prebuilt examples from github actions. https://pub.dev/packages/fvp",
             "prs": [
@@ -7201,7 +7201,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2546,
+            "repo_stars": 2547,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7516,7 +7516,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181764,
+            "repo_stars": 181778,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7586,7 +7586,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1865,
+            "repo_stars": 1864,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -7992,7 +7992,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5361,
+            "repo_stars": 5362,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -8181,7 +8181,7 @@
             ]
         },
         "justfoolingaround/animdl": {
-            "repo_stars": 1527,
+            "repo_stars": 1528,
             "repo_link": "https://github.com/justfoolingaround/animdl",
             "repo_description": "A highly efficient, fast, powerful and light-weight anime downloader and streamer for your favorite anime.",
             "prs": [
@@ -8314,7 +8314,7 @@
             ]
         },
         "Hexer10/youtube_explode_dart": {
-            "repo_stars": 424,
+            "repo_stars": 423,
             "repo_link": "https://github.com/Hexer10/youtube_explode_dart",
             "repo_description": "Dart library to interact with many Youtube APIs",
             "prs": [
@@ -8412,7 +8412,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17697,
+            "repo_stars": 17696,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
@@ -8433,7 +8433,7 @@
             ]
         },
         "rodion-m/dio_smart_retry": {
-            "repo_stars": 106,
+            "repo_stars": 105,
             "repo_link": "https://github.com/rodion-m/dio_smart_retry",
             "repo_description": "Flexible retry library for Dio. A next generation of an abandoned dio_retry package.",
             "prs": [
