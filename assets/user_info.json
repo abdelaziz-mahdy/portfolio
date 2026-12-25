@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-24T09:44:10+00:00",
+    "generated_at": "2026-12-25T09:46:07+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1181,8 +1181,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1864,
-            "forks": 563,
+            "stars": 1866,
+            "forks": 564,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-23T05:29:39Z",
+            "updated_at": "2026-12-25T08:35:14Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1244,7 +1244,7 @@
     ],
     "pull_requests": {
         "pytorch/executorch": {
-            "repo_stars": 5257,
+            "repo_stars": 5263,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1391,7 +1391,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77403,
+            "repo_stars": 77438,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7103,7 +7103,7 @@
             ]
         },
         "wang-bin/fvp": {
-            "repo_stars": 371,
+            "repo_stars": 372,
             "repo_link": "https://github.com/wang-bin/fvp",
             "repo_description": "Flutter video player plugin for all desktop+mobile platforms. download prebuilt examples from github actions. https://pub.dev/packages/fvp",
             "prs": [
@@ -7201,7 +7201,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2549,
+            "repo_stars": 2551,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7292,7 +7292,7 @@
             ]
         },
         "simolus3/sqlite3.dart": {
-            "repo_stars": 303,
+            "repo_stars": 304,
             "repo_link": "https://github.com/simolus3/sqlite3.dart",
             "repo_description": "sqlite3 bindings for Dart",
             "prs": [
@@ -7516,7 +7516,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181729,
+            "repo_stars": 181775,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7586,7 +7586,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1864,
+            "repo_stars": 1866,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -8412,7 +8412,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17695,
+            "repo_stars": 17696,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
