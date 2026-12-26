@@ -83,9 +83,9 @@
 
 ## External
 
+- [foam-foundation/FOAM-LSP](https://github.com/foam-foundation/FOAM-LSP)
 - [pytorch/executorch](https://github.com/pytorch/executorch)
 - [nestjs/nest](https://github.com/nestjs/nest)
-- [foam-foundation/FOAM-LSP](https://github.com/foam-foundation/FOAM-LSP)
 - [foam-foundation/foam3](https://github.com/foam-foundation/foam3)
 - [wyrindev/flutter-media-session](https://github.com/wyrindev/flutter-media-session)
 - [petercinibulk/envied](https://github.com/petercinibulk/envied)

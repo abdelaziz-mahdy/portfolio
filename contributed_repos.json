@@ -315,16 +315,16 @@
     ],
     "external": [
         {
+            "name": "foam-foundation/FOAM-LSP",
+            "link": "https://github.com/foam-foundation/FOAM-LSP"
+        },
+        {
             "name": "pytorch/executorch",
             "link": "https://github.com/pytorch/executorch"
         },
         {
             "name": "nestjs/nest",
             "link": "https://github.com/nestjs/nest"
-        },
-        {
-            "name": "foam-foundation/FOAM-LSP",
-            "link": "https://github.com/foam-foundation/FOAM-LSP"
         },
         {
             "name": "foam-foundation/foam3",
