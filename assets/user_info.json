@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-26T09:18:20+00:00",
+    "generated_at": "2026-12-27T09:43:41+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1182,7 +1182,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1866,
-            "forks": 564,
+            "forks": 565,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1192,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-25T08:35:14Z",
+            "updated_at": "2026-12-26T12:22:25Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1249,6 +1249,76 @@
             "repo_description": " Language Server Protocol (LSP) for editing FOAM Source Code",
             "prs": [
                 {
+                    "title": "GitHub checks: one run per commit in place of two, and the test groups in parallel",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/94",
+                    "state": "open",
+                    "created_at": "2026-12-26T20:44:38Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Translation provider tests no longer fail when another test group is busy",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/93",
+                    "state": "merged",
+                    "created_at": "2026-12-26T13:48:41Z",
+                    "merged_at": "2026-12-26T15:09:11Z"
+                },
+                {
+                    "title": "Record the classes that the definition benchmark is judged against",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/92",
+                    "state": "merged",
+                    "created_at": "2026-12-26T13:44:10Z",
+                    "merged_at": "2026-12-26T21:11:45Z"
+                },
+                {
+                    "title": "Find references and call hierarchy follow what a name means: 93% of JavaScript and 95% of Java member uses found, was 28% and 2%",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/91",
+                    "state": "open",
+                    "created_at": "2026-12-26T12:26:18Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Completion in a model offers the right word 91% of the time, was 61%: class ids, enum values, booleans, imports",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/90",
+                    "state": "open",
+                    "created_at": "2026-12-26T11:43:52Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "The checks read the whole file: misspelt classes found 566 of 567 times, was 80, in a third of the time",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/89",
+                    "state": "open",
+                    "created_at": "2026-12-26T11:30:14Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Hierarchy, search and lookups by name also answer for classes the server did not load",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/88",
+                    "state": "open",
+                    "created_at": "2026-12-26T10:56:01Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Member completion and colouring read the syntax tree: right list 71% of the time, was 32%, and 91% in javaCode, was 12%",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/87",
+                    "state": "open",
+                    "created_at": "2026-12-26T10:50:47Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Go to definition works for objects whose class is not written: right 92% of the time, was 78%",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/86",
+                    "state": "open",
+                    "created_at": "2026-12-26T10:41:41Z",
+                    "merged_at": null
+                },
+                {
+                    "title": "Work out which class an object is when the code does not say",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/85",
+                    "state": "open",
+                    "created_at": "2026-12-26T09:36:29Z",
+                    "merged_at": null
+                },
+                {
                     "title": "Hover, type definition and parameter help describe what definition opens",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/84",
                     "state": "open",
@@ -1258,16 +1328,16 @@
                 {
                     "title": "The server answers while it checks the files a save touches: longest wait 25 s, now 1 s",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/83",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T09:02:14Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T12:44:35Z"
                 },
                 {
                     "title": "A large file with a syntax error is read in milliseconds, not seconds",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/82",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T08:16:22Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T12:44:31Z"
                 },
                 {
                     "title": "Go to definition in Java reads what a name means: right 86% of the time, was 35%",
@@ -1279,30 +1349,30 @@
                 {
                     "title": "Files edited while the server starts are seen without another save",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/80",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T07:08:22Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T20:04:01Z"
                 },
                 {
-                    "title": "Tests pass on a busy machine, and the types of a very large app are written",
+                    "title": "Tests pass on a busy machine, and two runs at once do not share files",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/79",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T07:07:54Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T12:44:39Z"
                 },
                 {
                     "title": "Go to definition reads the syntax tree: right 78% of the time, was 49%",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/78",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T06:37:27Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T13:35:43Z"
                 },
                 {
                     "title": "After an edit, every answer comes from the new text: subclasses, renamed and removed classes, git pull",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/77",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T04:37:57Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T14:24:36Z"
                 },
                 {
                     "title": "Worktree CLI: read declarations from a syntax tree, run no code of a file",
@@ -1349,9 +1419,9 @@
                 {
                     "title": "Definition, rename and parameter help answer for the right object",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/70",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T03:25:40Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-26T11:36:42Z"
                 },
                 {
                     "title": "Start the server from one cached file of source texts",
@@ -1587,7 +1657,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5264,
+            "repo_stars": 5265,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1734,7 +1804,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77461,
+            "repo_stars": 77501,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7334,7 +7404,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2551,
+            "repo_stars": 2552,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7649,7 +7719,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181808,
+            "repo_stars": 181868,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -8083,7 +8153,7 @@
             ]
         },
         "Frezyx/talker": {
-            "repo_stars": 845,
+            "repo_stars": 846,
             "repo_link": "https://github.com/Frezyx/talker",
             "repo_description": "\u260e\ufe0f Advanced error handler and logger for dart and flutter apps",
             "prs": [
@@ -8125,7 +8195,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5364,
+            "repo_stars": 5365,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -8419,7 +8489,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12836,
+            "repo_stars": 12837,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8433,7 +8503,7 @@
             ]
         },
         "leanflutter/window_manager": {
-            "repo_stars": 851,
+            "repo_stars": 852,
             "repo_link": "https://github.com/leanflutter/window_manager",
             "repo_description": "The window_manager plugin provides comprehensive window management capabilities for Flutter desktop applications, enabling full control over window size, position, appearance, close behavior, and listening to events.",
             "prs": [
