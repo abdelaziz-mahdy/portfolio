@@ -1,11 +1,48 @@
 {
-    "generated_at": "2026-12-27T09:43:41+00:00",
+    "generated_at": "2026-12-28T10:43:30+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
     "image_url": "https://avatars.githubusercontent.com/u/25157308?u=c38336b33da17ac441897b8095c9a1d338576458&v=4",
     "profile_url": "https://github.com/abdelaziz-mahdy",
     "repos": [
+        {
+            "name": "loadpump",
+            "full_name": "abdelaziz-mahdy/loadpump",
+            "owner": "abdelaziz-mahdy",
+            "link": "https://github.com/abdelaziz-mahdy/loadpump",
+            "description": "Fast HTTP load generator for Linux: fixed-rate or full-speed, mixed requests, accurate latency at 500k+ requests/s",
+            "stars": 0,
+            "forks": 0,
+            "language": "Go",
+            "topics": [
+                "benchmark",
+                "benchmarking",
+                "epoll",
+                "golang",
+                "http",
+                "load-generator"
+            ],
+            "updated_at": "2026-12-27T17:39:27Z",
+            "archived": false,
+            "is_organization": false,
+            "demo_url": null
+        },
+        {
+            "name": "iptv_player",
+            "full_name": "abdelaziz-mahdy/iptv_player",
+            "owner": "abdelaziz-mahdy",
+            "link": "https://github.com/abdelaziz-mahdy/iptv_player",
+            "description": "Watch your own IPTV subscription on Android TV, phone, Mac, Windows and Linux. Supports Xtream Codes and M3U links.",
+            "stars": 0,
+            "forks": 1,
+            "language": "Dart",
+            "topics": [],
+            "updated_at": "2026-12-27T17:09:44Z",
+            "archived": false,
+            "is_organization": false,
+            "demo_url": null
+        },
         {
             "name": "flutter_meedu_videoplayer",
             "full_name": "abdelaziz-mahdy/flutter_meedu_videoplayer",
@@ -690,21 +727,6 @@
             "demo_url": null
         },
         {
-            "name": "iptv_player",
-            "full_name": "abdelaziz-mahdy/iptv_player",
-            "owner": "abdelaziz-mahdy",
-            "link": "https://github.com/abdelaziz-mahdy/iptv_player",
-            "description": "IPTV player for Android (phone + TV) and desktop \u2014 Xtream Codes, M3U/M3U8, XMLTV EPG, libmpv (fvp) playback. Flutter.",
-            "stars": 0,
-            "forks": 1,
-            "language": "Dart",
-            "topics": [],
-            "updated_at": "2026-10-25T17:58:56Z",
-            "archived": false,
-            "is_organization": false,
-            "demo_url": null
-        },
-        {
             "name": "executorch_flutter_models",
             "full_name": "abdelaziz-mahdy/executorch_flutter_models",
             "owner": "abdelaziz-mahdy",
@@ -1181,8 +1203,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1866,
-            "forks": 565,
+            "stars": 1868,
+            "forks": 568,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1192,7 +1214,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-26T12:22:25Z",
+            "updated_at": "2026-12-28T09:15:35Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1203,7 +1225,7 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
-            "stars": 62,
+            "stars": 63,
             "forks": 112,
             "language": "Nix",
             "topics": [
@@ -1214,7 +1236,7 @@
                 "ffmpeg",
                 "ios"
             ],
-            "updated_at": "2026-11-24T15:36:20Z",
+            "updated_at": "2026-12-28T07:32:44Z",
             "archived": false,
             "is_organization": true,
             "demo_url": null
@@ -1249,11 +1271,46 @@
             "repo_description": " Language Server Protocol (LSP) for editing FOAM Source Code",
             "prs": [
                 {
+                    "title": "A save of a foam.lang file no longer breaks every request until a restart",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/99",
+                    "state": "merged",
+                    "created_at": "2026-12-27T23:00:31Z",
+                    "merged_at": "2026-12-28T05:06:01Z"
+                },
+                {
+                    "title": "Find references and rename: inner classes' own requires:, unreadable folders, and callers an axiom writes",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/98",
+                    "state": "merged",
+                    "created_at": "2026-12-27T22:05:05Z",
+                    "merged_at": "2026-12-27T23:51:44Z"
+                },
+                {
+                    "title": "Inferred receivers: hooks held as a value get their property, and getAxiomsByClass answers for any class",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/97",
+                    "state": "merged",
+                    "created_at": "2026-12-27T21:10:07Z",
+                    "merged_at": "2026-12-27T21:46:07Z"
+                },
+                {
+                    "title": "Guides for agents: AGENTS.md, one page per topic, and a check of the install",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/96",
+                    "state": "merged",
+                    "created_at": "2026-12-27T16:07:15Z",
+                    "merged_at": "2026-12-27T21:41:47Z"
+                },
+                {
+                    "title": "Delete the position grammar: every feature reads the syntax tree",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/95",
+                    "state": "merged",
+                    "created_at": "2026-12-27T16:05:57Z",
+                    "merged_at": "2026-12-27T19:13:48Z"
+                },
+                {
                     "title": "GitHub checks: one run per commit in place of two, and the test groups in parallel",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/94",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T20:44:38Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T15:59:10Z"
                 },
                 {
                     "title": "Translation provider tests no longer fail when another test group is busy",
@@ -1272,58 +1329,58 @@
                 {
                     "title": "Find references and call hierarchy follow what a name means: 93% of JavaScript and 95% of Java member uses found, was 28% and 2%",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/91",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T12:26:18Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T17:58:00Z"
                 },
                 {
                     "title": "Completion in a model offers the right word 91% of the time, was 61%: class ids, enum values, booleans, imports",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/90",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T11:43:52Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T16:58:32Z"
                 },
                 {
                     "title": "The checks read the whole file: misspelt classes found 566 of 567 times, was 80, in a third of the time",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/89",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T11:30:14Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T17:04:41Z"
                 },
                 {
                     "title": "Hierarchy, search and lookups by name also answer for classes the server did not load",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/88",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T10:56:01Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T16:12:48Z"
                 },
                 {
                     "title": "Member completion and colouring read the syntax tree: right list 71% of the time, was 32%, and 91% in javaCode, was 12%",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/87",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T10:50:47Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T15:59:23Z"
                 },
                 {
                     "title": "Go to definition works for objects whose class is not written: right 92% of the time, was 78%",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/86",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T10:41:41Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T16:53:23Z"
                 },
                 {
                     "title": "Work out which class an object is when the code does not say",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/85",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T09:36:29Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T16:08:43Z"
                 },
                 {
                     "title": "Hover, type definition and parameter help describe what definition opens",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/84",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T09:14:14Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T15:59:16Z"
                 },
                 {
                     "title": "The server answers while it checks the files a save touches: longest wait 25 s, now 1 s",
@@ -1342,9 +1399,9 @@
                 {
                     "title": "Go to definition in Java reads what a name means: right 86% of the time, was 35%",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/81",
-                    "state": "open",
+                    "state": "merged",
                     "created_at": "2026-12-26T07:58:09Z",
-                    "merged_at": null
+                    "merged_at": "2026-12-27T15:08:29Z"
                 },
                 {
                     "title": "Files edited while the server starts are seen without another save",
@@ -1657,7 +1714,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5265,
+            "repo_stars": 5268,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1804,7 +1861,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77501,
+            "repo_stars": 77514,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7404,7 +7461,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2552,
+            "repo_stars": 2554,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7719,7 +7776,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181868,
+            "repo_stars": 181900,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7789,7 +7846,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1866,
+            "repo_stars": 1868,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -8370,7 +8427,7 @@
             ]
         },
         "fastforgedev/fastforge": {
-            "repo_stars": 1159,
+            "repo_stars": 1160,
             "repo_link": "https://github.com/fastforgedev/fastforge",
             "repo_description": "Ship every app faster to your users \u2014 Build, package, and publish with one clear configuration. Target popular distribution formats and app stores while fitting naturally into your CI/CD pipeline.",
             "prs": [
@@ -8384,7 +8441,7 @@
             ]
         },
         "justfoolingaround/animdl": {
-            "repo_stars": 1528,
+            "repo_stars": 1527,
             "repo_link": "https://github.com/justfoolingaround/animdl",
             "repo_description": "A highly efficient, fast, powerful and light-weight anime downloader and streamer for your favorite anime.",
             "prs": [
@@ -8489,7 +8546,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12837,
+            "repo_stars": 12835,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8503,7 +8560,7 @@
             ]
         },
         "leanflutter/window_manager": {
-            "repo_stars": 852,
+            "repo_stars": 853,
             "repo_link": "https://github.com/leanflutter/window_manager",
             "repo_description": "The window_manager plugin provides comprehensive window management capabilities for Flutter desktop applications, enabling full control over window size, position, appearance, close behavior, and listening to events.",
             "prs": [
@@ -8615,7 +8672,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17698,
+            "repo_stars": 17699,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
