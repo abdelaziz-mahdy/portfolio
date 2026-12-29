@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-28T10:43:30+00:00",
+    "generated_at": "2026-12-29T10:19:45+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1203,8 +1203,8 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1868,
-            "forks": 568,
+            "stars": 1869,
+            "forks": 570,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1214,7 +1214,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-28T09:15:35Z",
+            "updated_at": "2026-12-28T21:22:21Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1270,6 +1270,20 @@
             "repo_link": "https://github.com/foam-foundation/FOAM-LSP",
             "repo_description": " Language Server Protocol (LSP) for editing FOAM Source Code",
             "prs": [
+                {
+                    "title": "Infer tests no longer fail when another client on the same files runs first",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/103",
+                    "state": "merged",
+                    "created_at": "2026-12-28T18:36:22Z",
+                    "merged_at": "2026-12-28T20:31:39Z"
+                },
+                {
+                    "title": "Find references still answers when a file or folder may not be read",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/100",
+                    "state": "merged",
+                    "created_at": "2026-12-28T16:01:34Z",
+                    "merged_at": "2026-12-28T18:05:56Z"
+                },
                 {
                     "title": "A save of a foam.lang file no longer breaks every request until a restart",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/99",
@@ -1714,7 +1728,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5268,
+            "repo_stars": 5269,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1861,7 +1875,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77514,
+            "repo_stars": 77527,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7461,7 +7475,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2554,
+            "repo_stars": 2556,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7776,7 +7790,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181900,
+            "repo_stars": 181908,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7846,7 +7860,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1868,
+            "repo_stars": 1869,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -8252,7 +8266,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5365,
+            "repo_stars": 5366,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -8294,7 +8308,7 @@
             ]
         },
         "vicajilau/flutter_file_picker": {
-            "repo_stars": 1575,
+            "repo_stars": 1576,
             "repo_link": "https://github.com/vicajilau/flutter_file_picker",
             "repo_description": "File picker plugin for Flutter, compatible with mobile (iOS & Android), Web, Desktop (Mac, Linux, Windows) platforms with Flutter Go support.",
             "prs": [
@@ -8427,7 +8441,7 @@
             ]
         },
         "fastforgedev/fastforge": {
-            "repo_stars": 1160,
+            "repo_stars": 1161,
             "repo_link": "https://github.com/fastforgedev/fastforge",
             "repo_description": "Ship every app faster to your users \u2014 Build, package, and publish with one clear configuration. Target popular distribution formats and app stores while fitting naturally into your CI/CD pipeline.",
             "prs": [
@@ -8441,7 +8455,7 @@
             ]
         },
         "justfoolingaround/animdl": {
-            "repo_stars": 1527,
+            "repo_stars": 1526,
             "repo_link": "https://github.com/justfoolingaround/animdl",
             "repo_description": "A highly efficient, fast, powerful and light-weight anime downloader and streamer for your favorite anime.",
             "prs": [
