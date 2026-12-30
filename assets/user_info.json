@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-29T10:19:45+00:00",
+    "generated_at": "2026-12-30T10:11:25+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1203,7 +1203,7 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1869,
+            "stars": 1868,
             "forks": 570,
             "language": "Dart",
             "topics": [
@@ -1214,7 +1214,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-28T21:22:21Z",
+            "updated_at": "2026-12-30T09:58:56Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1226,7 +1226,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 63,
-            "forks": 112,
+            "forks": 113,
             "language": "Nix",
             "topics": [
                 "build",
@@ -1728,7 +1728,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5269,
+            "repo_stars": 5272,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1875,7 +1875,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77527,
+            "repo_stars": 77517,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7475,7 +7475,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2556,
+            "repo_stars": 2557,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7489,7 +7489,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3337,
+            "repo_stars": 3339,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7566,7 +7566,7 @@
             ]
         },
         "simolus3/sqlite3.dart": {
-            "repo_stars": 304,
+            "repo_stars": 303,
             "repo_link": "https://github.com/simolus3/sqlite3.dart",
             "repo_description": "sqlite3 bindings for Dart",
             "prs": [
@@ -7790,7 +7790,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181908,
+            "repo_stars": 181913,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7860,7 +7860,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1869,
+            "repo_stars": 1868,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -8266,7 +8266,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5366,
+            "repo_stars": 5365,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
@@ -8441,7 +8441,7 @@
             ]
         },
         "fastforgedev/fastforge": {
-            "repo_stars": 1161,
+            "repo_stars": 1162,
             "repo_link": "https://github.com/fastforgedev/fastforge",
             "repo_description": "Ship every app faster to your users \u2014 Build, package, and publish with one clear configuration. Target popular distribution formats and app stores while fitting naturally into your CI/CD pipeline.",
             "prs": [
@@ -8560,7 +8560,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12835,
+            "repo_stars": 12834,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8686,7 +8686,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17699,
+            "repo_stars": 17697,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
