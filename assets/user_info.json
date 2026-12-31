@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-30T10:11:25+00:00",
+    "generated_at": "2026-12-31T10:02:38+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1203,7 +1203,7 @@
             "owner": "media-kit",
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
-            "stars": 1868,
+            "stars": 1869,
             "forks": 570,
             "language": "Dart",
             "topics": [
@@ -1214,7 +1214,7 @@
                 "cpp",
                 "media-player"
             ],
-            "updated_at": "2026-12-30T09:58:56Z",
+            "updated_at": "2026-12-31T06:50:46Z",
             "archived": false,
             "is_organization": true,
             "demo_url": "https://github.com/media-kit/media-kit"
@@ -1226,7 +1226,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 63,
-            "forks": 113,
+            "forks": 114,
             "language": "Nix",
             "topics": [
                 "build",
@@ -1270,6 +1270,41 @@
             "repo_link": "https://github.com/foam-foundation/FOAM-LSP",
             "repo_description": " Language Server Protocol (LSP) for editing FOAM Source Code",
             "prs": [
+                {
+                    "title": "CLI refs find a constant that Java writes alone after a static import",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/108",
+                    "state": "merged",
+                    "created_at": "2026-12-31T02:39:38Z",
+                    "merged_at": "2026-12-31T03:21:54Z"
+                },
+                {
+                    "title": "Find references, definition and hover know the constants of a class",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/107",
+                    "state": "merged",
+                    "created_at": "2026-12-30T23:36:09Z",
+                    "merged_at": "2026-12-31T01:38:41Z"
+                },
+                {
+                    "title": "The CLI finds a DAO or service by name, limits a long refs answer, and works without git",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/106",
+                    "state": "merged",
+                    "created_at": "2026-12-30T23:25:53Z",
+                    "merged_at": "2026-12-31T01:18:18Z"
+                },
+                {
+                    "title": "Lint and the editor report Java that would not compile",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/105",
+                    "state": "merged",
+                    "created_at": "2026-12-30T23:25:27Z",
+                    "merged_at": "2026-12-31T01:38:25Z"
+                },
+                {
+                    "title": "Rename refuses, and names the file, when one cannot be read",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/104",
+                    "state": "merged",
+                    "created_at": "2026-12-30T23:24:46Z",
+                    "merged_at": "2026-12-31T01:38:11Z"
+                },
                 {
                     "title": "Infer tests no longer fail when another client on the same files runs first",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/103",
@@ -1728,7 +1763,7 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5272,
+            "repo_stars": 5278,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
@@ -1875,7 +1910,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77517,
+            "repo_stars": 77543,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7790,7 +7825,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181913,
+            "repo_stars": 181941,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -7860,7 +7895,7 @@
             ]
         },
         "media-kit/media-kit": {
-            "repo_stars": 1868,
+            "repo_stars": 1869,
             "repo_link": "https://github.com/media-kit/media-kit",
             "repo_description": "Cross-platform video player & audio player for Flutter & Dart.",
             "prs": [
@@ -8266,7 +8301,7 @@
             ]
         },
         "flutter/packages": {
-            "repo_stars": 5365,
+            "repo_stars": 5364,
             "repo_link": "https://github.com/flutter/packages",
             "repo_description": "A collection of useful packages maintained by the Flutter team",
             "prs": [
