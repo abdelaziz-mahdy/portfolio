@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-31T10:02:38+00:00",
+    "generated_at": "2027-01-01T10:33:24+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1869,
-            "forks": 570,
+            "forks": 571,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1910,7 +1910,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77543,
+            "repo_stars": 77556,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7510,7 +7510,7 @@
             ]
         },
         "google/XNNPACK": {
-            "repo_stars": 2557,
+            "repo_stars": 2556,
             "repo_link": "https://github.com/google/XNNPACK",
             "repo_description": "High-efficiency floating-point neural network inference operators for mobile, server, and Web",
             "prs": [
@@ -7524,7 +7524,7 @@
             ]
         },
         "serverpod/serverpod": {
-            "repo_stars": 3339,
+            "repo_stars": 3338,
             "repo_link": "https://github.com/serverpod/serverpod",
             "repo_description": "Serverpod is a next-generation app and web server, explicitly built for the Flutter and Dart ecosystem.",
             "prs": [
@@ -7825,7 +7825,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181941,
+            "repo_stars": 181993,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -8490,7 +8490,7 @@
             ]
         },
         "justfoolingaround/animdl": {
-            "repo_stars": 1526,
+            "repo_stars": 1527,
             "repo_link": "https://github.com/justfoolingaround/animdl",
             "repo_description": "A highly efficient, fast, powerful and light-weight anime downloader and streamer for your favorite anime.",
             "prs": [
@@ -8721,7 +8721,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17697,
+            "repo_stars": 17698,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
