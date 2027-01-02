@@ -1,5 +1,5 @@
 {
-    "generated_at": "2027-01-01T10:33:24+00:00",
+    "generated_at": "2027-01-02T09:49:23+00:00",
     "username": "abdelaziz-mahdy",
     "name": "Abdelaziz Mahdy",
     "bio": "Flutter plugin author who goes down to the native layer. On-device ML, video and casting, FFI, Rust. FOAM3 contributor.",
@@ -1204,7 +1204,7 @@
             "link": "https://github.com/media-kit/media-kit",
             "description": "Cross-platform video player & audio player for Flutter & Dart.",
             "stars": 1869,
-            "forks": 571,
+            "forks": 573,
             "language": "Dart",
             "topics": [
                 "dart",
@@ -1226,7 +1226,7 @@
             "link": "https://github.com/media-kit/libmpv-darwin-build",
             "description": "libmpv for macOS & iOS.",
             "stars": 63,
-            "forks": 114,
+            "forks": 115,
             "language": "Nix",
             "topics": [
                 "build",
@@ -1270,6 +1270,90 @@
             "repo_link": "https://github.com/foam-foundation/FOAM-LSP",
             "repo_description": " Language Server Protocol (LSP) for editing FOAM Source Code",
             "prs": [
+                {
+                    "title": "The split test run is even, and inferServer takes 50 seconds instead of 89",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/122",
+                    "state": "merged",
+                    "created_at": "2027-01-02T04:35:59Z",
+                    "merged_at": "2027-01-02T06:50:02Z"
+                },
+                {
+                    "title": "foam_i18n_translate names the messages whose messageMap is a constant or has a spread",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/121",
+                    "state": "merged",
+                    "created_at": "2027-01-02T04:15:54Z",
+                    "merged_at": "2027-01-02T06:31:40Z"
+                },
+                {
+                    "title": "install.sh check tells a project folder that is an unfilled variable, and reads Codex configs right",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/120",
+                    "state": "merged",
+                    "created_at": "2027-01-02T02:53:51Z",
+                    "merged_at": "2027-01-02T03:07:07Z"
+                },
+                {
+                    "title": "foam_i18n_translate reads the messages of every class in a file, and names those it cannot write",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/119",
+                    "state": "merged",
+                    "created_at": "2027-01-02T02:33:44Z",
+                    "merged_at": "2027-01-02T03:06:15Z"
+                },
+                {
+                    "title": "Core files changed by a checkout show in a running server",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/117",
+                    "state": "merged",
+                    "created_at": "2027-01-02T01:57:15Z",
+                    "merged_at": "2027-01-02T03:05:58Z"
+                },
+                {
+                    "title": "foamIndex tests take 13 seconds instead of 20, and --bail stops a run at its first failure",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/116",
+                    "state": "merged",
+                    "created_at": "2027-01-02T01:31:44Z",
+                    "merged_at": "2027-01-02T02:21:30Z"
+                },
+                {
+                    "title": "A class saved with a typo, or before the class it names, is right once that is fixed",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/115",
+                    "state": "merged",
+                    "created_at": "2027-01-02T00:15:10Z",
+                    "merged_at": "2027-01-02T02:20:58Z"
+                },
+                {
+                    "title": "A saved foam.lang file keeps the axioms, relationships and refinements of the registry",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/114",
+                    "state": "merged",
+                    "created_at": "2027-01-01T23:11:39Z",
+                    "merged_at": "2027-01-02T00:48:44Z"
+                },
+                {
+                    "title": "CLI refs finds constants and enum values used through X.data",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/113",
+                    "state": "merged",
+                    "created_at": "2027-01-01T23:05:55Z",
+                    "merged_at": "2027-01-02T00:48:41Z"
+                },
+                {
+                    "title": "foam_i18n_translate translates into the languages it is given",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/112",
+                    "state": "merged",
+                    "created_at": "2027-01-01T22:48:43Z",
+                    "merged_at": "2027-01-02T01:25:20Z"
+                },
+                {
+                    "title": "Find references works where .git cannot be read, and a class may be named constructor",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/111",
+                    "state": "merged",
+                    "created_at": "2027-01-01T21:55:53Z",
+                    "merged_at": "2027-01-01T22:38:15Z"
+                },
+                {
+                    "title": "Tests no longer fail at random on a busy machine or in one process",
+                    "link": "https://github.com/foam-foundation/FOAM-LSP/pull/110",
+                    "state": "merged",
+                    "created_at": "2027-01-01T21:08:38Z",
+                    "merged_at": "2027-01-01T21:56:33Z"
+                },
                 {
                     "title": "CLI refs find a constant that Java writes alone after a static import",
                     "link": "https://github.com/foam-foundation/FOAM-LSP/pull/108",
@@ -1763,10 +1847,17 @@
             ]
         },
         "pytorch/executorch": {
-            "repo_stars": 5278,
+            "repo_stars": 5280,
             "repo_link": "https://github.com/pytorch/executorch",
             "repo_description": "On-device AI across mobile, embedded and edge for PyTorch",
             "prs": [
+                {
+                    "title": "Metal backend: read transposed mm, addmm and topk inputs correctly",
+                    "link": "https://github.com/pytorch/executorch/pull/27547",
+                    "state": "open",
+                    "created_at": "2027-01-02T04:24:38Z",
+                    "merged_at": null
+                },
                 {
                     "title": "[ET-WebGPU] Keep integer math, broadcasting comparisons and cropping on CPU",
                     "link": "https://github.com/pytorch/executorch/pull/27161",
@@ -1910,7 +2001,7 @@
             ]
         },
         "nestjs/nest": {
-            "repo_stars": 77556,
+            "repo_stars": 77568,
             "repo_link": "https://github.com/nestjs/nest",
             "repo_description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems \ud83d\ude80",
             "prs": [
@@ -7825,7 +7916,7 @@
             ]
         },
         "flutter/flutter": {
-            "repo_stars": 181993,
+            "repo_stars": 182007,
             "repo_link": "https://github.com/flutter/flutter",
             "repo_description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
             "prs": [
@@ -8595,7 +8686,7 @@
             ]
         },
         "cfug/dio": {
-            "repo_stars": 12834,
+            "repo_stars": 12835,
             "repo_link": "https://github.com/cfug/dio",
             "repo_description": "A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.",
             "prs": [
@@ -8721,7 +8812,7 @@
             ]
         },
         "flutter-team-archive/plugins": {
-            "repo_stars": 17698,
+            "repo_stars": 17701,
             "repo_link": "https://github.com/flutter-team-archive/plugins",
             "repo_description": "Plugins for Flutter maintained by the Flutter team",
             "prs": [
